@@ -1,0 +1,603 @@
+{
+  "login": {
+    "endpoint": "POST https://api.thecopypocket.com/api/auth/login",
+    "accessToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI0YmZjYjFhNy01MmE1LTRjN2YtOGV...",
+    "refreshToken": "1347563e6e33d51367776a27269a38928cb368361839c9ce1a56d9f0b08725a9...",
+    "accessToken_httpOnly": true,
+    "refreshToken_httpOnly": true,
+    "localStorage": {
+      "user": "{\"id\":\"4bfcb1a7-52a5-4c7f-8ebf-19f730803f09\",\"email\":\"jhlnaegele@gmail.com\",\"isAdmin\":false,\"tier\":\"mensal\"}"
+    }
+  },
+  "agents": {
+    "criativo": {
+      "url": "https://thecopypocket.com/criativo",
+      "structure": {
+        "textareas": [
+          {
+            "id": "",
+            "name": "",
+            "placeholder": "Descreva o que você precisa...",
+            "rows": 1,
+            "className": "w-full px-4 py-3 bg-transparent text-[16px] text-white place"
+          }
+        ],
+        "inputs": [],
+        "selects": [],
+        "buttons": [
+          {
+            "text": "Conteúdos",
+            "type": "submit",
+            "id": ""
+          },
+          {
+            "text": "Pocket BriefingPRO",
+            "type": "submit",
+            "id": ""
+          },
+          {
+            "text": "Avaliador de CopyPRO",
+            "type": "submit",
+            "id": ""
+          },
+          {
+            "text": "Acervo de CopyPRO",
+            "type": "submit",
+            "id": ""
+          },
+          {
+            "text": "Sair",
+            "type": "submit",
+            "id": ""
+          },
+          {
+            "text": "Conteúdos",
+            "type": "submit",
+            "id": ""
+          },
+          {
+            "text": "Pocket Briefing\nPRO",
+            "type": "submit",
+            "id": ""
+          },
+          {
+            "text": "Avaliador de Copy\nPRO",
+            "type": "submit",
+            "id": ""
+          },
+          {
+            "text": "Acervo de Copy\nPRO",
+            "type": "submit",
+            "id": ""
+          },
+          {
+            "text": "Sair",
+            "type": "submit",
+            "id": ""
+          },
+          {
+            "text": "Salvar chat",
+            "type": "submit",
+            "id": ""
+          },
+          {
+            "text": "Limpar conversa",
+            "type": "submit",
+            "id": ""
+          },
+          {
+            "text": "Upgrade Semestral",
+            "type": "submit",
+            "id": ""
+          },
+          {
+            "text": "Upgrade Anual",
+            "type": "submit",
+            "id": ""
+          },
+          {
+            "text": "Agora não, obrigado",
+            "type": "submit",
+            "id": ""
+          }
+        ],
+        "labels": []
+      },
+      "submit_result": {
+        "attempted": true,
+        "success": false,
+        "reason": "botao nao encontrado"
+      },
+      "api_calls": [
+        {
+          "url": "https://api.thecopypocket.com/api/my-business",
+          "method": "GET",
+          "status": 200,
+          "post_data": null,
+          "body": {}
+        },
+        {
+          "url": "https://api.thecopypocket.com/api/chat/history/conteudo/storytelling",
+          "method": "GET",
+          "status": 200,
+          "post_data": null,
+          "body": {}
+        },
+        {
+          "url": "https://api.thecopypocket.com/api/my-business",
+          "method": "GET",
+          "status": 200,
+          "post_data": null,
+          "body": {
+            "business": null
+          }
+        },
+        {
+          "url": "https://api.thecopypocket.com/api/chat/history/criativo",
+          "method": "GET",
+          "status": 200,
+          "post_data": null,
+          "body": {
+            "messages": [
+              {
+                "role": "user",
+                "content": "Melhore essa copy: Você que é padre, seminarista, canonista, a gente precisa conversar sobre uma coisa. Com certeza os senhores sabem que as leis da Igreja nem sempre estiveram codificadas num código de direito canônico. As leis da Igreja estavam contidas em vários documentos, como os Decretais de Gregório IX, os Decretos de Graciano, Clementinas, e por aí vai, formando o grande corpus iuris canonici. Só que eram documentos, né, bem complexos de se entender. Tanto é que Papa São Pio X e Bento XV viram a necessidade de codificar tudo em um único código, o famoso Código de Direito Canônico Pio-Benedictino de 1917. E cá entre nós, de Direito Canônico todo mundo sabe que existe, mas é todo mundo que sabe aplicar? Olha, já escutei muita reclamação dentre os próprios clérigos de que o Direito Canônico tem sido muito relativizado e que não existe quase um norte para se interpretar essas leis. Mas olha, eu tô aqui para ajudar. A Custódia Fidei, junto com a Editora Cardeal, está lançando os comentários ao Código de Direito Canônico de 1917, do Dom Charles Augustine, com todas as fontes históricas e comentários bem robustos, fontes filosóficas também, para melhor entendimento do Direito Canônico de 1917. E sim, eu sei, o que é utilizado atualmente é o de 83, porém muitos cânones do de 83 São repetições do dia 17. E entender, estudar os comentários do Dom Charles Augustine ao Código do Dia 17 pode sim ser um luzeiro para interpretação de muitos cânones atuais. Mas a melhor notícia é que os comentários estão com desconto maravilhoso e frete grátis para os 100 primeiros que comprarem. Agora, notícia ruim é que o frete grátis já tá acabando e logo logo o desconto também já vai acabar. Assim como a campanha. E para que eu possa te ajudar mais ainda, basta que você clique aqui embaixo em saiba mais para que você possa logo garantir o seu. Os envios serão feitos em junho ainda deste ano."
+              },
+              {
+                "role": "assistant",
+                "content": "# COPY OTIMIZADA - VERSÃO PROFISSIONAL DE ALTA CONVERSÃO\n\n---\n\n**[HOOK - Padrão de Interrupção + Autoridade]**\n\nPadre. Seminarista. Canonista.  \nSe você já sentiu que o Direito Canônico virou terra de ninguém...  \n...onde cada um interpreta como quer, sem norte, sem rigor, sem fundamento histórico...  \nEntão essa mensagem é para você.\n\n---\n\n**[CONEXÃO - Validação da Dor + Contexto Histórico]**\n\nPorque todos sabem que o Direito Canônico *existe*.  \nMas quantos realmente sabem *aplicá-lo* com segurança?\n\nQuantas vezes você já viu decisões pastorais sendo tomadas...  \n...sem critério jurídico sólido?  \n...sem respeito às fontes?  \n...sem compreensão da tradição canônica que sustenta a Igreja há séculos?\n\nE olha: não é culpa sua.\n\nPorque o Direito Canônico sempre foi *complexo*.  \nAntes de 1917, as leis da Igreja estavam espalhadas em dezenas de documentos:  \nDecretais de Gregório IX, Decretos de Graciano, Clementinas...  \nUm verdadeiro labirinto jurídico que formava o *Corpus Iuris Canonici*.\n\nFoi por isso que **São Pio X e Bento XV** viram a urgência de codificar tudo num único código:  \nO **Código Pio-Beneditino de 1917**.\n\n---\n\n**[PROBLEMA - Agitação da Dor Atual]**\n\nMas mesmo com o Código de 1983 em vigor...  \n...a verdade é brutal:\n\n**O Direito Canônico tem sido relativizado.**\n\nCânones são ignorados.  \nInterpretações são feitas sem critério.  \nE o que deveria ser **fundamento sólido** da vida eclesial...  \n...virou terreno pantanoso de subjetivismo.\n\nVocê já ouviu isso entre os próprios clérigos, não é?  \nEssa sensação de que falta **norte interpretativo**.  \nFalta **rigor**.  \nFalta **fundamento histórico e filosófico** para entender o que a Igreja *realmente* quis dizer em cada cânon.\n\nE sabe qual é o pior?  \nMuitos cânones do Código de 1983 são **repetições literais** do Código de 1917.\n\nEntão se você não entende o de 1917...  \n...como vai aplicar o de 1983 com segurança?\n\n---\n\n**[SOLUÇÃO - Apresentação da Oferta com Autoridade]**\n\nÉ exatamente por isso que a **Custódia Fidei**, em parceria com a **Editora Cardeal**...  \n...está lançando algo que pode mudar completamente a forma como você estuda e aplica o Direito Canônico:\n\n**Os Comentários ao Código de Direito Canônico de 1917**  \n**de Dom Charles Augustine.**\n\nE não é \"mais um livro de Direito Canônico\".\n\nEstamos falando de:\n\n✅ **Comentários cânon por cânon** do Código de 1917  \n✅ **Todas as fontes históricas** que fundamentam cada lei  \n✅ **Análise filosófica e teológica** para interpretação precisa  \n✅ **Rigor acadêmico** que serve de base para entender o Código de 1983\n\nPorque aqui está a verdade que ninguém te contou:\n\n**Entender o Código de 1917 é ter a chave de interpretação do Código de 1983.**\n\nMuitos cânones atuais são repetições.  \nE quando você estuda os comentários de Dom Charles Augustine...  \n...você não está apenas \"lendo sobre o passado\".\n\nVocê está ganhando **clareza interpretativa** para o presente.\n\n---\n\n**[PROVA SOCIAL + URGÊNCIA]**\n\nE olha: já tem gente garantindo.\n\nPorque além de ser uma obra **inédita no Brasil**...  \n...estamos oferecendo algo que não vai durar:\n\n🔥 **Desconto exclusivo** para os primeiros compradores  \n🔥 **Frete grátis** para os 100 primeiros pedidos  \n\nMas aqui está o problema:\n\n**O frete grátis já está acabando.**  \n**O desconto também.**  \n**E a campanha tem prazo.**\n\nIsso significa que se você não agir agora...  \n...vai pagar mais caro.  \nOu pior: vai ficar sem.\n\n---\n\n**[OFERTA + CTA - Chamada Para Ação Direta]**\n\nEntão se você quer ter em mãos...  \n...a obra de referência que vai te dar **segurança jurídica canônica**...  \n...com fontes históricas, filosóficas e teológicas que nenhum outro comentário oferece no Brasil...\n\n**Clique agora no botão \"Saiba Mais\" abaixo.**\n\nGaranta seu exemplar.  \nGaranta o desconto.  \nGaranta o frete grátis enquanto ainda dá tempo.\n\nOs envios começam ainda em **junho deste ano**.\n\nE lembre-se:\n\n**Quem domina as fontes, domina a interpretação.**  \n**Quem domina a interpretação, domina a aplicação.**\n\nNão deixe o Direito Canônico ser relativizado.  \nNão deixe suas decisões pastorais ficarem sem fundamento.\n\n**Clique agora e garanta o seu.**\n\n---\n\n## 🧠 RACIONAL ESTRATÉGICO DA COPY\n\n### **1. Gatilhos Emocionais Utilizados:**\n- **Autoridade** (São Pio X, Bento XV, Dom Charles Augustine)\n- **Escassez** (100 primeiros, frete grátis acabando)\n- **Urgência** (campanha com prazo, desconto temporário)\n- **Dor/Frustração** (relativização do Direito Canônico, falta de norte)\n- **Solução Exclusiva** (obra inédita no Brasil, rigor acadêmico)\n\n### **2. Emoção Dominante Ativada:**\n**Frustração transformada em Esperança.**  \nO público sente a dor da falta de rigor canônico → e vê a solução como \"a chave\" para resolver isso.\n\n### **3. Nível de Consciência do Público:**\n**Nível 3-4 (Consciente do Problema + Consciente da Solução).**  \nEles sabem que o Direito Canônico é relativizado, mas não sabem que os Comentários de 1917 são a chave interpretativa.\n\n### **4. Estrutura Aplicada:**\n**HOOK → CONEXÃO → PROBLEMA → AGITAÇÃO → SOLUÇÃO → PROVA → OFERTA → CTA**\n\n### **5. Referências Teóricas Usadas:**\n- **Alex Hormozi (Price Raise):** \"A forma mais fácil de fazer mais dinheiro é cobrar mais pelas mesmas coisas\" → aqui, aplicado como \"a forma mais eficaz de dominar o Direito Canônico é ir à fonte histórica\".\n- **121 Hooks (Hormozi):** Uso de padrões de interrupção + validação de dor.\n- **Fast Cash (Hormozi):** Oferta ultra-premium com justificativa de valor alto (rigor acadêmico, fontes históricas).\n- **Lead Nurture (Hormozi):** Remoção de fricção (\"Clique agora\") + aumento de disponibilidade emocional (\"não deixe o Direito Canônico ser relativizado\").\n\n---\n\n## 🎯 VARIAÇÕES TESTÁVEIS\n\n### **Hook Alternativo 1:**\n\"Você já viu um padre tomar uma decisão canônica... sem saber se estava certo ou errado? Pois é. E não é culpa dele.\"\n\n### **Hook Alternativo 2:**\n\"Se o Direito Canônico fosse levado a sério... metade das decisões pastorais seriam diferentes. E você sabe disso.\"\n\n### **CTA Alternativo:**\n\"Clique agora e seja um dos 100 primeiros a garantir frete grátis + desconto exclusivo. Depois disso, você vai pagar mais caro. Literalmente.\"\n\n---\n\n**Tempo estimado de leitura/fala:** 1min45s  \n**Foco:** Conversão direta com autoridade histórica e urgência controlada."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "landing_page": {
+      "url": "https://thecopypocket.com/landing-page",
+      "structure": {
+        "textareas": [
+          {
+            "id": "",
+            "name": "",
+            "placeholder": "Descreva o que você precisa...",
+            "rows": 1,
+            "className": "w-full px-4 py-3 bg-transparent text-[16px] text-white place"
+          }
+        ],
+        "inputs": [],
+        "selects": [],
+        "buttons": [
+          {
+            "text": "Conteúdos",
+            "type": "submit",
+            "id": ""
+          },
+          {
+            "text": "Pocket BriefingPRO",
+            "type": "submit",
+            "id": ""
+          },
+          {
+            "text": "Avaliador de CopyPRO",
+            "type": "submit",
+            "id": ""
+          },
+          {
+            "text": "Acervo de CopyPRO",
+            "type": "submit",
+            "id": ""
+          },
+          {
+            "text": "Sair",
+            "type": "submit",
+            "id": ""
+          },
+          {
+            "text": "Conteúdos",
+            "type": "submit",
+            "id": ""
+          },
+          {
+            "text": "Pocket Briefing\nPRO",
+            "type": "submit",
+            "id": ""
+          },
+          {
+            "text": "Avaliador de Copy\nPRO",
+            "type": "submit",
+            "id": ""
+          },
+          {
+            "text": "Acervo de Copy\nPRO",
+            "type": "submit",
+            "id": ""
+          },
+          {
+            "text": "Sair",
+            "type": "submit",
+            "id": ""
+          },
+          {
+            "text": "Upgrade Semestral",
+            "type": "submit",
+            "id": ""
+          },
+          {
+            "text": "Upgrade Anual",
+            "type": "submit",
+            "id": ""
+          },
+          {
+            "text": "Agora não, obrigado",
+            "type": "submit",
+            "id": ""
+          }
+        ],
+        "labels": []
+      },
+      "submit_result": {
+        "attempted": true,
+        "success": false,
+        "reason": "botao nao encontrado"
+      },
+      "api_calls": [
+        {
+          "url": "https://api.thecopypocket.com/api/chat/history/landingPage",
+          "method": "GET",
+          "status": 200,
+          "post_data": null,
+          "body": {
+            "messages": []
+          }
+        },
+        {
+          "url": "https://api.thecopypocket.com/api/my-business",
+          "method": "GET",
+          "status": 200,
+          "post_data": null,
+          "body": {
+            "business": null
+          }
+        }
+      ]
+    },
+    "stories": {
+      "url": "https://thecopypocket.com/conteudo/stories",
+      "structure": {
+        "textareas": [
+          {
+            "id": "",
+            "name": "",
+            "placeholder": "Descreva o que você precisa...",
+            "rows": 1,
+            "className": "w-full px-4 py-3 bg-transparent text-[16px] text-white place"
+          }
+        ],
+        "inputs": [],
+        "selects": [],
+        "buttons": [
+          {
+            "text": "Conteúdos",
+            "type": "submit",
+            "id": ""
+          },
+          {
+            "text": "Pocket BriefingPRO",
+            "type": "submit",
+            "id": ""
+          },
+          {
+            "text": "Avaliador de CopyPRO",
+            "type": "submit",
+            "id": ""
+          },
+          {
+            "text": "Acervo de CopyPRO",
+            "type": "submit",
+            "id": ""
+          },
+          {
+            "text": "Sair",
+            "type": "submit",
+            "id": ""
+          },
+          {
+            "text": "Conteúdos",
+            "type": "submit",
+            "id": ""
+          },
+          {
+            "text": "Pocket Briefing\nPRO",
+            "type": "submit",
+            "id": ""
+          },
+          {
+            "text": "Avaliador de Copy\nPRO",
+            "type": "submit",
+            "id": ""
+          },
+          {
+            "text": "Acervo de Copy\nPRO",
+            "type": "submit",
+            "id": ""
+          },
+          {
+            "text": "Sair",
+            "type": "submit",
+            "id": ""
+          },
+          {
+            "text": "Upgrade Semestral",
+            "type": "submit",
+            "id": ""
+          },
+          {
+            "text": "Upgrade Anual",
+            "type": "submit",
+            "id": ""
+          },
+          {
+            "text": "Agora não, obrigado",
+            "type": "submit",
+            "id": ""
+          }
+        ],
+        "labels": []
+      },
+      "submit_result": {
+        "attempted": true,
+        "success": false,
+        "reason": "botao nao encontrado"
+      },
+      "api_calls": [
+        {
+          "url": "https://api.thecopypocket.com/api/chat/history/conteudo/stories",
+          "method": "GET",
+          "status": 200,
+          "post_data": null,
+          "body": {
+            "messages": []
+          }
+        },
+        {
+          "url": "https://api.thecopypocket.com/api/my-business",
+          "method": "GET",
+          "status": 200,
+          "post_data": null,
+          "body": {
+            "business": null
+          }
+        }
+      ]
+    },
+    "storytelling": {
+      "url": "https://thecopypocket.com/conteudo/storytelling",
+      "structure": {
+        "textareas": [
+          {
+            "id": "",
+            "name": "",
+            "placeholder": "Descreva o que você precisa...",
+            "rows": 1,
+            "className": "w-full px-4 py-3 bg-transparent text-[16px] text-white place"
+          }
+        ],
+        "inputs": [],
+        "selects": [],
+        "buttons": [
+          {
+            "text": "Conteúdos",
+            "type": "submit",
+            "id": ""
+          },
+          {
+            "text": "Pocket BriefingPRO",
+            "type": "submit",
+            "id": ""
+          },
+          {
+            "text": "Avaliador de CopyPRO",
+            "type": "submit",
+            "id": ""
+          },
+          {
+            "text": "Acervo de CopyPRO",
+            "type": "submit",
+            "id": ""
+          },
+          {
+            "text": "Sair",
+            "type": "submit",
+            "id": ""
+          },
+          {
+            "text": "Conteúdos",
+            "type": "submit",
+            "id": ""
+          },
+          {
+            "text": "Pocket Briefing\nPRO",
+            "type": "submit",
+            "id": ""
+          },
+          {
+            "text": "Avaliador de Copy\nPRO",
+            "type": "submit",
+            "id": ""
+          },
+          {
+            "text": "Acervo de Copy\nPRO",
+            "type": "submit",
+            "id": ""
+          },
+          {
+            "text": "Sair",
+            "type": "submit",
+            "id": ""
+          },
+          {
+            "text": "Upgrade Semestral",
+            "type": "submit",
+            "id": ""
+          },
+          {
+            "text": "Upgrade Anual",
+            "type": "submit",
+            "id": ""
+          },
+          {
+            "text": "Agora não, obrigado",
+            "type": "submit",
+            "id": ""
+          }
+        ],
+        "labels": []
+      },
+      "submit_result": {
+        "attempted": true,
+        "success": false,
+        "reason": "botao nao encontrado"
+      },
+      "api_calls": [
+        {
+          "url": "https://api.thecopypocket.com/api/my-business",
+          "method": "GET",
+          "status": 200,
+          "post_data": null,
+          "body": {
+            "business": null
+          }
+        },
+        {
+          "url": "https://api.thecopypocket.com/api/chat/history/conteudo/storytelling",
+          "method": "GET",
+          "status": 200,
+          "post_data": null,
+          "body": {
+            "messages": []
+          }
+        }
+      ]
+    },
+    "legenda_post": {
+      "url": "https://thecopypocket.com/conteudo/legenda-post",
+      "structure": {
+        "textareas": [
+          {
+            "id": "",
+            "name": "",
+            "placeholder": "Descreva o que você precisa...",
+            "rows": 1,
+            "className": "w-full px-4 py-3 bg-transparent text-[16px] text-white place"
+          }
+        ],
+        "inputs": [],
+        "selects": [],
+        "buttons": [
+          {
+            "text": "Conteúdos",
+            "type": "submit",
+            "id": ""
+          },
+          {
+            "text": "Pocket BriefingPRO",
+            "type": "submit",
+            "id": ""
+          },
+          {
+            "text": "Avaliador de CopyPRO",
+            "type": "submit",
+            "id": ""
+          },
+          {
+            "text": "Acervo de CopyPRO",
+            "type": "submit",
+            "id": ""
+          },
+          {
+            "text": "Sair",
+            "type": "submit",
+            "id": ""
+          },
+          {
+            "text": "Conteúdos",
+            "type": "submit",
+            "id": ""
+          },
+          {
+            "text": "Pocket Briefing\nPRO",
+            "type": "submit",
+            "id": ""
+          },
+          {
+            "text": "Avaliador de Copy\nPRO",
+            "type": "submit",
+            "id": ""
+          },
+          {
+            "text": "Acervo de Copy\nPRO",
+            "type": "submit",
+            "id": ""
+          },
+          {
+            "text": "Sair",
+            "type": "submit",
+            "id": ""
+          },
+          {
+            "text": "Upgrade Semestral",
+            "type": "submit",
+            "id": ""
+          },
+          {
+            "text": "Upgrade Anual",
+            "type": "submit",
+            "id": ""
+          },
+          {
+            "text": "Agora não, obrigado",
+            "type": "submit",
+            "id": ""
+          }
+        ],
+        "labels": []
+      },
+      "submit_result": {
+        "attempted": true,
+        "success": false,
+        "reason": "botao nao encontrado"
+      },
+      "api_calls": [
+        {
+          "url": "https://api.thecopypocket.com/api/my-business",
+          "method": "GET",
+          "status": 200,
+          "post_data": null,
+          "body": {
+            "business": null
+          }
+        },
+        {
+          "url": "https://api.thecopypocket.com/api/chat/history/conteudo/legenda_post",
+          "method": "GET",
+          "status": 200,
+          "post_data": null,
+          "body": {
+            "messages": []
+          }
+        }
+      ]
+    }
+  },
+  "api_summary": {
+    "unique_endpoints": [
+      "POST https://api.thecopypocket.com/api/auth/login",
+      "GET https://api.thecopypocket.com/api/my-business",
+      "GET https://api.thecopypocket.com/api/chat/history/conteudo/storytelling",
+      "GET https://api.thecopypocket.com/api/chat/history/criativo",
+      "GET https://api.thecopypocket.com/api/chat/history/landingPage",
+      "GET https://api.thecopypocket.com/api/chat/history/conteudo/stories",
+      "GET https://api.thecopypocket.com/api/chat/history/conteudo/legenda_post"
+    ]
+  }
+}

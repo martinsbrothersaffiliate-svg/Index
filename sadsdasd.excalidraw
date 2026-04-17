@@ -1,0 +1,188 @@
+{
+  "type": "excalidraw",
+  "version": 2,
+  "source": "INDEX Studio",
+  "elements": [
+    {
+      "id": "o3EGEa6bNuusdqJUn3bhv",
+      "type": "freedraw",
+      "x": 731,
+      "y": 171,
+      "width": 326,
+      "height": 247,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "a0",
+      "roundness": null,
+      "seed": 893206268,
+      "version": 37,
+      "versionNonce": 179000772,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1775555874727,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          -6,
+          0
+        ],
+        [
+          -24,
+          2
+        ],
+        [
+          -48,
+          7
+        ],
+        [
+          -84,
+          19
+        ],
+        [
+          -121,
+          33
+        ],
+        [
+          -143,
+          45
+        ],
+        [
+          -158,
+          56
+        ],
+        [
+          -163,
+          67
+        ],
+        [
+          -162,
+          76
+        ],
+        [
+          -142,
+          94
+        ],
+        [
+          -119,
+          107
+        ],
+        [
+          -83,
+          125
+        ],
+        [
+          -34,
+          147
+        ],
+        [
+          13,
+          172
+        ],
+        [
+          48,
+          194
+        ],
+        [
+          62,
+          208
+        ],
+        [
+          64,
+          218
+        ],
+        [
+          55,
+          228
+        ],
+        [
+          36,
+          238
+        ],
+        [
+          -1,
+          245
+        ],
+        [
+          -94,
+          247
+        ],
+        [
+          -163,
+          243
+        ],
+        [
+          -217,
+          237
+        ],
+        [
+          -248,
+          231
+        ],
+        [
+          -261,
+          228
+        ],
+        [
+          -262,
+          228
+        ],
+        [
+          -262,
+          226
+        ],
+        [
+          -258,
+          225
+        ],
+        [
+          -247,
+          224
+        ],
+        [
+          -222,
+          225
+        ],
+        [
+          -211,
+          227
+        ],
+        [
+          -207,
+          227
+        ],
+        [
+          -206,
+          227
+        ],
+        [
+          -206,
+          228
+        ],
+        [
+          -206,
+          228
+        ]
+      ],
+      "pressures": [],
+      "simulatePressure": true
+    }
+  ],
+  "appState": {
+    "viewBackgroundColor": "#ffffff",
+    "gridSize": 20
+  },
+  "files": {}
+}

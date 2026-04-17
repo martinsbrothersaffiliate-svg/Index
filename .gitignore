@@ -1,0 +1,38 @@
+# Sessão e estado local
+_matrix/.current_user.json
+_matrix/index.json
+
+# Outputs gerados (cada usuário tem os seus)
+squads/*/output/
+squads/*/_investigations/
+
+# Arquivos de debug/sessão CopyPocket
+copypocket_login_debug.json
+copypocket_report.json
+copypocket_save_business.json
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+env/
+
+# Excalidraw (repo clonado separado)
+excalidraw/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Obsidian cache
+.obsidian/workspace
+.obsidian/workspace.json
+.obsidian/cache

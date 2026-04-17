@@ -1,0 +1,598 @@
+{
+  "business": {
+    "structure": {
+      "inputs": [
+        {
+          "tag": "textarea",
+          "id": "",
+          "name": "",
+          "type": "textarea",
+          "placeholder": "Descreva o que você precisa...",
+          "label": ""
+        }
+      ],
+      "buttons": [
+        {
+          "text": "Conteúdos",
+          "type": "submit"
+        },
+        {
+          "text": "Pocket BriefingPRO",
+          "type": "submit"
+        },
+        {
+          "text": "Avaliador de CopyPRO",
+          "type": "submit"
+        },
+        {
+          "text": "Acervo de CopyPRO",
+          "type": "submit"
+        },
+        {
+          "text": "Sair",
+          "type": "submit"
+        },
+        {
+          "text": "Conteúdos",
+          "type": "submit"
+        },
+        {
+          "text": "Pocket Briefing\nPRO",
+          "type": "submit"
+        },
+        {
+          "text": "Avaliador de Copy\nPRO",
+          "type": "submit"
+        },
+        {
+          "text": "Acervo de Copy\nPRO",
+          "type": "submit"
+        },
+        {
+          "text": "Sair",
+          "type": "submit"
+        },
+        {
+          "text": "Salvar chat",
+          "type": "submit"
+        },
+        {
+          "text": "Limpar conversa",
+          "type": "submit"
+        }
+      ],
+      "headings": [
+        "Conteúdos",
+        "Copy.pocket",
+        "Copy.pocket"
+      ],
+      "fullText": "Copy.pocket\n\nGerador de Copys\n\nConteúdos\nStories\nStorytelling\nLegenda Post\nCriativos\nLanding Pages\nMeu Negócio\nAnotações\nMinha Assinatura\n\nPOCKET PRO\n\nPocket Briefing\nPRO\nAvaliador de Copy\nPRO\nAcervo de Copy\nPRO\n\nLogado como\n\njhlnaegele@gmail.com\n\nSair\nCrie uma legenda curta sobre fe catolica.\n# 🎯 ANÁLISE DO TEMA\n\nTema identificado: Fé católica  \nTipo de conteúdo: Espiritual/Religioso  \nObjetivo: Criar conexão emocional através da vulnerabilidade e propósito\n\n---\n\n# 📋 40 GANCHOS CRIADOS\n\n### OPINIÃO CONTROVERSA (10)\n1. A maioria das pessoas vai à missa, mas não vive a fé.\n2. Você reza quando precisa, mas esquece quando está bem.\n3. Ser católico não é ir à igreja. É carregar a cruz todo dia.\n4. Ninguém fala, mas a fé dói antes de libertar.\n5. Você pede milagre, mas não aceita o tempo de Deus.\n6. A verdade que ninguém conta: fé sem ação é ilusão.\n7. Católico de domingo não sobrevive segunda-feira.\n8. Você quer paz, mas não quer perdoar.\n9. Rezar o terço é fácil. Difícil é viver o que ele ensina.\n10. A fé que você mostra nas redes não é a que você vive em casa.\n\n### EDUCACIONAL (10)\n11. 3 sinais de que sua fé está morrendo (e você nem percebeu)\n12. O que ninguém te ensinou sobre oração\n13. Por que você desiste da fé quando as coisas apertam\n14. A diferença entre religião e relacionamento com Deus\n15. Como a confissão mudou minha vida em 30 dias\n16. O erro que todo católico comete na oração\n17. Por que você não sente Deus (e como mudar isso)\n18. 5 mentiras que te afastam da fé\n19. O que Jesus faria no seu lugar agora\n20. Como transformar dor em propósito através da fé\n\n### LISTA (10)\n21. 3 coisas que aprendi perdendo tudo e encontrando Deus\n22. 5 verdades sobre fé que ninguém te conta\n23. 7 sinais de que você está vivendo no piloto automático espiritual\n24. 4 motivos para você não desistir da sua fé hoje\n25. 3 orações que mudaram minha vida completamente\n26. 5 erros que cometi como católico (e como corrigi)\n27. 3 passos para voltar à fé depois de se afastar\n28. 4 verd"
+    }
+  },
+  "documents": {
+    "documentos": {
+      "fileInputs": 0,
+      "dropzones": 0,
+      "preview": "Copy.pocket\n\nGerador de Copys\n\nConteúdos\nStories\nStorytelling\nLegenda Post\nCriativos\nLanding Pages\nMeu Negócio\nAnotações\nMinha Assinatura\n\nPOCKET PRO\n\nPocket Briefing\nPRO\nAvaliador de Copy\nPRO\nAcervo de Copy\nPRO\n\nLogado como\n\njhlnaegele@gmail.com\n\nSair\nCrie uma legenda curta sobre fe catolica.\n# 🎯 ANÁLISE DO TEMA\n\nTema identificado: Fé católica  \nTipo de conteúdo: Espiritual/Religioso  \nObjetivo: Criar conexão emocional através da vulnerabilidade e propósito\n\n---\n\n# 📋 40 GANCHOS CRIADOS\n\n### OPINIÃO CONTROVERSA (10)\n1. A maioria das pessoas vai à missa, mas não vive a fé.\n2. Você reza quando precisa, mas esquece quando está bem.\n3. Ser católico não é ir à igreja. É carregar a cruz todo dia.\n4. Ninguém fala, mas a fé dói antes de libertar.\n5. Você pede milagre, mas não aceita o tempo de Deus.\n6. A verdade que ninguém conta: fé sem ação é ilusão.\n7. Católico de domingo não sobrevive segunda-feira.\n8. Você quer paz, mas não quer perdoar.\n9. Rezar o terço é fácil. Difícil é viver o que ele ensina.\n10. A fé que você mostra nas redes não é a que você vive em casa.\n\n### EDUCACIONAL (10)\n11. 3 sinais de que sua fé está morrendo (e você nem percebeu)\n12. O que ninguém te ensinou sobre oração\n13. Por que você desiste da fé quando as coisas apertam\n14. A diferença entre religião e relacionamento com Deus\n15. Como a confissão mudou minha vida em 30 dias\n16. O erro que todo católico comete na oração\n17. Por que você não sente Deus (e como mudar isso)\n18. 5 mentiras que te afastam da fé\n"
+    },
+    "documents": {
+      "fileInputs": 0,
+      "dropzones": 0,
+      "preview": "Copy.pocket\n\nGerador de Copys\n\nConteúdos\nStories\nStorytelling\nLegenda Post\nCriativos\nLanding Pages\nMeu Negócio\nAnotações\nMinha Assinatura\n\nPOCKET PRO\n\nPocket Briefing\nPRO\nAvaliador de Copy\nPRO\nAcervo de Copy\nPRO\n\nLogado como\n\njhlnaegele@gmail.com\n\nSair\nCrie uma legenda curta sobre fe catolica.\n# 🎯 ANÁLISE DO TEMA\n\nTema identificado: Fé católica  \nTipo de conteúdo: Espiritual/Religioso  \nObjetivo: Criar conexão emocional através da vulnerabilidade e propósito\n\n---\n\n# 📋 40 GANCHOS CRIADOS\n\n### OPINIÃO CONTROVERSA (10)\n1. A maioria das pessoas vai à missa, mas não vive a fé.\n2. Você reza quando precisa, mas esquece quando está bem.\n3. Ser católico não é ir à igreja. É carregar a cruz todo dia.\n4. Ninguém fala, mas a fé dói antes de libertar.\n5. Você pede milagre, mas não aceita o tempo de Deus.\n6. A verdade que ninguém conta: fé sem ação é ilusão.\n7. Católico de domingo não sobrevive segunda-feira.\n8. Você quer paz, mas não quer perdoar.\n9. Rezar o terço é fácil. Difícil é viver o que ele ensina.\n10. A fé que você mostra nas redes não é a que você vive em casa.\n\n### EDUCACIONAL (10)\n11. 3 sinais de que sua fé está morrendo (e você nem percebeu)\n12. O que ninguém te ensinou sobre oração\n13. Por que você desiste da fé quando as coisas apertam\n14. A diferença entre religião e relacionamento com Deus\n15. Como a confissão mudou minha vida em 30 dias\n16. O erro que todo católico comete na oração\n17. Por que você não sente Deus (e como mudar isso)\n18. 5 mentiras que te afastam da fé\n"
+    },
+    "arquivos": {
+      "fileInputs": 0,
+      "dropzones": 0,
+      "preview": "Copy.pocket\n\nGerador de Copys\n\nConteúdos\nStories\nStorytelling\nLegenda Post\nCriativos\nLanding Pages\nMeu Negócio\nAnotações\nMinha Assinatura\n\nPOCKET PRO\n\nPocket Briefing\nPRO\nAvaliador de Copy\nPRO\nAcervo de Copy\nPRO\n\nLogado como\n\njhlnaegele@gmail.com\n\nSair\nCrie uma legenda curta sobre fe catolica.\n# 🎯 ANÁLISE DO TEMA\n\nTema identificado: Fé católica  \nTipo de conteúdo: Espiritual/Religioso  \nObjetivo: Criar conexão emocional através da vulnerabilidade e propósito\n\n---\n\n# 📋 40 GANCHOS CRIADOS\n\n### OPINIÃO CONTROVERSA (10)\n1. A maioria das pessoas vai à missa, mas não vive a fé.\n2. Você reza quando precisa, mas esquece quando está bem.\n3. Ser católico não é ir à igreja. É carregar a cruz todo dia.\n4. Ninguém fala, mas a fé dói antes de libertar.\n5. Você pede milagre, mas não aceita o tempo de Deus.\n6. A verdade que ninguém conta: fé sem ação é ilusão.\n7. Católico de domingo não sobrevive segunda-feira.\n8. Você quer paz, mas não quer perdoar.\n9. Rezar o terço é fácil. Difícil é viver o que ele ensina.\n10. A fé que você mostra nas redes não é a que você vive em casa.\n\n### EDUCACIONAL (10)\n11. 3 sinais de que sua fé está morrendo (e você nem percebeu)\n12. O que ninguém te ensinou sobre oração\n13. Por que você desiste da fé quando as coisas apertam\n14. A diferença entre religião e relacionamento com Deus\n15. Como a confissão mudou minha vida em 30 dias\n16. O erro que todo católico comete na oração\n17. Por que você não sente Deus (e como mudar isso)\n18. 5 mentiras que te afastam da fé\n"
+    },
+    "upload": {
+      "fileInputs": 0,
+      "dropzones": 0,
+      "preview": "Copy.pocket\n\nGerador de Copys\n\nConteúdos\nStories\nStorytelling\nLegenda Post\nCriativos\nLanding Pages\nMeu Negócio\nAnotações\nMinha Assinatura\n\nPOCKET PRO\n\nPocket Briefing\nPRO\nAvaliador de Copy\nPRO\nAcervo de Copy\nPRO\n\nLogado como\n\njhlnaegele@gmail.com\n\nSair\nCrie uma legenda curta sobre fe catolica.\n# 🎯 ANÁLISE DO TEMA\n\nTema identificado: Fé católica  \nTipo de conteúdo: Espiritual/Religioso  \nObjetivo: Criar conexão emocional através da vulnerabilidade e propósito\n\n---\n\n# 📋 40 GANCHOS CRIADOS\n\n### OPINIÃO CONTROVERSA (10)\n1. A maioria das pessoas vai à missa, mas não vive a fé.\n2. Você reza quando precisa, mas esquece quando está bem.\n3. Ser católico não é ir à igreja. É carregar a cruz todo dia.\n4. Ninguém fala, mas a fé dói antes de libertar.\n5. Você pede milagre, mas não aceita o tempo de Deus.\n6. A verdade que ninguém conta: fé sem ação é ilusão.\n7. Católico de domingo não sobrevive segunda-feira.\n8. Você quer paz, mas não quer perdoar.\n9. Rezar o terço é fácil. Difícil é viver o que ele ensina.\n10. A fé que você mostra nas redes não é a que você vive em casa.\n\n### EDUCACIONAL (10)\n11. 3 sinais de que sua fé está morrendo (e você nem percebeu)\n12. O que ninguém te ensinou sobre oração\n13. Por que você desiste da fé quando as coisas apertam\n14. A diferença entre religião e relacionamento com Deus\n15. Como a confissão mudou minha vida em 30 dias\n16. O erro que todo católico comete na oração\n17. Por que você não sente Deus (e como mudar isso)\n18. 5 mentiras que te afastam da fé\n"
+    },
+    "acervo": {
+      "fileInputs": 0,
+      "dropzones": 0,
+      "preview": "Copy.pocket\n\nGerador de Copys\n\nConteúdos\nStories\nStorytelling\nLegenda Post\nCriativos\nLanding Pages\nMeu Negócio\nAnotações\nMinha Assinatura\n\nPOCKET PRO\n\nPocket Briefing\nPRO\nAvaliador de Copy\nPRO\nAcervo de Copy\nPRO\n\nLogado como\n\njhlnaegele@gmail.com\n\nSair\nCrie uma legenda curta sobre fe catolica.\n# 🎯 ANÁLISE DO TEMA\n\nTema identificado: Fé católica  \nTipo de conteúdo: Espiritual/Religioso  \nObjetivo: Criar conexão emocional através da vulnerabilidade e propósito\n\n---\n\n# 📋 40 GANCHOS CRIADOS\n\n### OPINIÃO CONTROVERSA (10)\n1. A maioria das pessoas vai à missa, mas não vive a fé.\n2. Você reza quando precisa, mas esquece quando está bem.\n3. Ser católico não é ir à igreja. É carregar a cruz todo dia.\n4. Ninguém fala, mas a fé dói antes de libertar.\n5. Você pede milagre, mas não aceita o tempo de Deus.\n6. A verdade que ninguém conta: fé sem ação é ilusão.\n7. Católico de domingo não sobrevive segunda-feira.\n8. Você quer paz, mas não quer perdoar.\n9. Rezar o terço é fácil. Difícil é viver o que ele ensina.\n10. A fé que você mostra nas redes não é a que você vive em casa.\n\n### EDUCACIONAL (10)\n11. 3 sinais de que sua fé está morrendo (e você nem percebeu)\n12. O que ninguém te ensinou sobre oração\n13. Por que você desiste da fé quando as coisas apertam\n14. A diferença entre religião e relacionamento com Deus\n15. Como a confissão mudou minha vida em 30 dias\n16. O erro que todo católico comete na oração\n17. Por que você não sente Deus (e como mudar isso)\n18. 5 mentiras que te afastam da fé\n"
+    },
+    "pocket-briefing": {
+      "fileInputs": 0,
+      "dropzones": 0,
+      "preview": "Copy.pocket\n\nGerador de Copys\n\nConteúdos\nStories\nStorytelling\nLegenda Post\nCriativos\nLanding Pages\nMeu Negócio\nAnotações\nMinha Assinatura\n\nPOCKET PRO\n\nPocket Briefing\nPRO\nAvaliador de Copy\nPRO\nAcervo de Copy\nPRO\n\nLogado como\n\njhlnaegele@gmail.com\n\nSair\nCrie uma legenda curta sobre fe catolica.\n# 🎯 ANÁLISE DO TEMA\n\nTema identificado: Fé católica  \nTipo de conteúdo: Espiritual/Religioso  \nObjetivo: Criar conexão emocional através da vulnerabilidade e propósito\n\n---\n\n# 📋 40 GANCHOS CRIADOS\n\n### OPINIÃO CONTROVERSA (10)\n1. A maioria das pessoas vai à missa, mas não vive a fé.\n2. Você reza quando precisa, mas esquece quando está bem.\n3. Ser católico não é ir à igreja. É carregar a cruz todo dia.\n4. Ninguém fala, mas a fé dói antes de libertar.\n5. Você pede milagre, mas não aceita o tempo de Deus.\n6. A verdade que ninguém conta: fé sem ação é ilusão.\n7. Católico de domingo não sobrevive segunda-feira.\n8. Você quer paz, mas não quer perdoar.\n9. Rezar o terço é fácil. Difícil é viver o que ele ensina.\n10. A fé que você mostra nas redes não é a que você vive em casa.\n\n### EDUCACIONAL (10)\n11. 3 sinais de que sua fé está morrendo (e você nem percebeu)\n12. O que ninguém te ensinou sobre oração\n13. Por que você desiste da fé quando as coisas apertam\n14. A diferença entre religião e relacionamento com Deus\n15. Como a confissão mudou minha vida em 30 dias\n16. O erro que todo católico comete na oração\n17. Por que você não sente Deus (e como mudar isso)\n18. 5 mentiras que te afastam da fé\n"
+    },
+    "briefing": {
+      "fileInputs": 0,
+      "dropzones": 0,
+      "preview": "Copy.pocket\n\nGerador de Copys\n\nConteúdos\nStories\nStorytelling\nLegenda Post\nCriativos\nLanding Pages\nMeu Negócio\nAnotações\nMinha Assinatura\n\nPOCKET PRO\n\nPocket Briefing\nPRO\nAvaliador de Copy\nPRO\nAcervo de Copy\nPRO\n\nLogado como\n\njhlnaegele@gmail.com\n\nSair\nCrie uma legenda curta sobre fe catolica.\n# 🎯 ANÁLISE DO TEMA\n\nTema identificado: Fé católica  \nTipo de conteúdo: Espiritual/Religioso  \nObjetivo: Criar conexão emocional através da vulnerabilidade e propósito\n\n---\n\n# 📋 40 GANCHOS CRIADOS\n\n### OPINIÃO CONTROVERSA (10)\n1. A maioria das pessoas vai à missa, mas não vive a fé.\n2. Você reza quando precisa, mas esquece quando está bem.\n3. Ser católico não é ir à igreja. É carregar a cruz todo dia.\n4. Ninguém fala, mas a fé dói antes de libertar.\n5. Você pede milagre, mas não aceita o tempo de Deus.\n6. A verdade que ninguém conta: fé sem ação é ilusão.\n7. Católico de domingo não sobrevive segunda-feira.\n8. Você quer paz, mas não quer perdoar.\n9. Rezar o terço é fácil. Difícil é viver o que ele ensina.\n10. A fé que você mostra nas redes não é a que você vive em casa.\n\n### EDUCACIONAL (10)\n11. 3 sinais de que sua fé está morrendo (e você nem percebeu)\n12. O que ninguém te ensinou sobre oração\n13. Por que você desiste da fé quando as coisas apertam\n14. A diferença entre religião e relacionamento com Deus\n15. Como a confissão mudou minha vida em 30 dias\n16. O erro que todo católico comete na oração\n17. Por que você não sente Deus (e como mudar isso)\n18. 5 mentiras que te afastam da fé\n"
+    },
+    "anotacoes": {
+      "fileInputs": 0,
+      "dropzones": 0,
+      "preview": "Copy.pocket\n\nGerador de Copys\n\nConteúdos\nStories\nStorytelling\nLegenda Post\nCriativos\nLanding Pages\nMeu Negócio\nAnotações\nMinha Assinatura\n\nPOCKET PRO\n\nPocket Briefing\nPRO\nAvaliador de Copy\nPRO\nAcervo de Copy\nPRO\n\nLogado como\n\njhlnaegele@gmail.com\n\nSair\nAnotações Salvas\n\n0 anotaçãoões\n\nNova Anotação\n\nNenhuma anotação salva ainda.\n\nSalve conversas importantes usando o botão \"Salvar Chat\""
+    }
+  },
+  "endpoints": [],
+  "sidebar_links": [
+    {
+      "text": "Conteúdos",
+      "href": "",
+      "onClick": ""
+    },
+    {
+      "text": "Stories",
+      "href": "https://thecopypocket.com/conteudo/stories",
+      "onClick": ""
+    },
+    {
+      "text": "Storytelling",
+      "href": "https://thecopypocket.com/conteudo/storytelling",
+      "onClick": ""
+    },
+    {
+      "text": "Legenda Post",
+      "href": "https://thecopypocket.com/conteudo/legenda-post",
+      "onClick": ""
+    },
+    {
+      "text": "Criativos",
+      "href": "https://thecopypocket.com/criativo",
+      "onClick": ""
+    },
+    {
+      "text": "Landing Pages",
+      "href": "https://thecopypocket.com/landing-page",
+      "onClick": ""
+    },
+    {
+      "text": "Meu Negócio",
+      "href": "https://thecopypocket.com/negocios",
+      "onClick": ""
+    },
+    {
+      "text": "Anotações",
+      "href": "https://thecopypocket.com/anotacoes",
+      "onClick": ""
+    },
+    {
+      "text": "Minha Assinatura",
+      "href": "https://thecopypocket.com/assinatura",
+      "onClick": ""
+    },
+    {
+      "text": "Pocket BriefingPRO",
+      "href": "",
+      "onClick": ""
+    },
+    {
+      "text": "Avaliador de CopyPRO",
+      "href": "",
+      "onClick": ""
+    },
+    {
+      "text": "Acervo de CopyPRO",
+      "href": "",
+      "onClick": ""
+    },
+    {
+      "text": "Conteúdos",
+      "href": "",
+      "onClick": ""
+    },
+    {
+      "text": "Stories",
+      "href": "https://thecopypocket.com/conteudo/stories",
+      "onClick": ""
+    },
+    {
+      "text": "Storytelling",
+      "href": "https://thecopypocket.com/conteudo/storytelling",
+      "onClick": ""
+    },
+    {
+      "text": "Legenda Post",
+      "href": "https://thecopypocket.com/conteudo/legenda-post",
+      "onClick": ""
+    },
+    {
+      "text": "Criativos",
+      "href": "https://thecopypocket.com/criativo",
+      "onClick": ""
+    },
+    {
+      "text": "Landing Pages",
+      "href": "https://thecopypocket.com/landing-page",
+      "onClick": ""
+    },
+    {
+      "text": "Meu Negócio",
+      "href": "https://thecopypocket.com/negocios",
+      "onClick": ""
+    },
+    {
+      "text": "Anotações",
+      "href": "https://thecopypocket.com/anotacoes",
+      "onClick": ""
+    },
+    {
+      "text": "Minha Assinatura",
+      "href": "https://thecopypocket.com/assinatura",
+      "onClick": ""
+    },
+    {
+      "text": "Pocket Briefing\nPRO",
+      "href": "",
+      "onClick": ""
+    },
+    {
+      "text": "Avaliador de Copy\nPRO",
+      "href": "",
+      "onClick": ""
+    },
+    {
+      "text": "Acervo de Copy\nPRO",
+      "href": "",
+      "onClick": ""
+    }
+  ],
+  "pocket_briefing": {
+    "fileInputs": [],
+    "textareas": [
+      {
+        "id": "",
+        "placeholder": "Descreva o que você precisa..."
+      }
+    ],
+    "buttons": [
+      "Conteúdos",
+      "Pocket BriefingPRO",
+      "Avaliador de CopyPRO",
+      "Acervo de CopyPRO",
+      "Sair",
+      "Conteúdos",
+      "Pocket Briefing\nPRO",
+      "Avaliador de Copy\nPRO",
+      "Acervo de Copy\nPRO",
+      "Sair",
+      "Salvar chat",
+      "Limpar conversa"
+    ],
+    "text": "Copy.pocket\n\nGerador de Copys\n\nConteúdos\nStories\nStorytelling\nLegenda Post\nCriativos\nLanding Pages\nMeu Negócio\nAnotações\nMinha Assinatura\n\nPOCKET PRO\n\nPocket Briefing\nPRO\nAvaliador de Copy\nPRO\nAcervo de Copy\nPRO\n\nLogado como\n\njhlnaegele@gmail.com\n\nSair\nCrie uma legenda curta sobre fe catolica.\n# 🎯 ANÁLISE DO TEMA\n\nTema identificado: Fé católica  \nTipo de conteúdo: Espiritual/Religioso  \nObjetivo: Criar conexão emocional através da vulnerabilidade e propósito\n\n---\n\n# 📋 40 GANCHOS CRIADOS\n\n### OPINIÃO CONTROVERSA (10)\n1. A maioria das pessoas vai à missa, mas não vive a fé.\n2. Você reza quando precisa, mas esquece quando está bem.\n3. Ser católico não é ir à igreja. É carregar a cruz todo dia.\n4. Ninguém fala, mas a fé dói antes de libertar.\n5. Você pede milagre, mas não aceita o tempo de Deus.\n6. A verdade que ninguém conta: fé sem ação é ilusão.\n7. Católico de domingo não sobrevive segunda-feira.\n8. Você quer paz, mas não quer perdoar.\n9. Rezar o terço é fácil. Difícil é viver o que ele ensina.\n10. A fé que você mostra nas redes não é a que você vive em casa.\n\n### EDUCACIONAL (10)\n11. 3 sinais de que sua fé está morrendo (e você nem percebeu)\n12. O que ninguém te ensinou sobre oração\n13. Por que você desiste da fé quando as coisas apertam\n14. A diferença entre religião e relacionamento com Deus\n15. Como a confissão mudou minha vida em 30 dias\n16. O erro que todo católico comete na oração\n17. Por que você não sente Deus (e como mudar isso)\n18. 5 mentiras que te afastam da fé\n19. O que Jesus faria no seu lugar agora\n20. Como transformar dor em propósito através da fé\n\n### LISTA (10)\n21. 3 coisas que aprendi perdendo tudo e encontrando Deus\n22. 5 verdades sobre fé que ninguém te conta\n23. 7 sinais de que você está vivendo no piloto automático espiritual\n24. 4 motivos para você não desistir da sua fé hoje\n25. 3 orações que mudaram minha vida completamente\n26. 5 erros que cometi como católico (e como corrigi)\n27. 3 passos para voltar à fé depois de se afastar\n28. 4 verd"
+  },
+  "all_api_calls": [
+    {
+      "method": "POST",
+      "url": "/api/auth/login",
+      "status": 200,
+      "post_data": "{\"email\":\"jhlnaegele@gmail.com\",\"password\":\"*Crttm13051970\"}",
+      "body": {
+        "user": {
+          "id": "4bfcb1a7-52a5-4c7f-8ebf-19f730803f09",
+          "email": "jhlnaegele@gmail.com",
+          "isAdmin": false,
+          "tier": "mensal"
+        }
+      }
+    },
+    {
+      "method": "GET",
+      "url": "/api/chat/history/conteudo/storytelling",
+      "status": 200,
+      "post_data": null,
+      "body": {
+        "messages": [
+          {
+            "role": "user",
+            "content": "Crie uma legenda curta sobre fe catolica."
+          },
+          {
+            "role": "assistant",
+            "content": "# 🎯 ANÁLISE DO TEMA\n\n**Tema identificado:** Fé católica  \n**Tipo de conteúdo:** Espiritual/Religioso  \n**Objetivo:** Criar conexão emocional através da vulnerabilidade e propósito\n\n---\n\n# 📋 40 GANCHOS CRIADOS\n\n### OPINIÃO CONTROVERSA (10)\n1. A maioria das pessoas vai à missa, mas não vive a fé.\n2. Você reza quando precisa, mas esquece quando está bem.\n3. Ser católico não é ir à igreja. É carregar a cruz todo dia.\n4. Ninguém fala, mas a fé dói antes de libertar.\n5. Você pede milagre, mas não aceita o tempo de Deus.\n6. A verdade que ninguém conta: fé sem ação é ilusão.\n7. Católico de domingo não sobrevive segunda-feira.\n8. Você quer paz, mas não quer perdoar.\n9. Rezar o terço é fácil. Difícil é viver o que ele ensina.\n10. A fé que você mostra nas redes não é a que você vive em casa.\n\n### EDUCACIONAL (10)\n11. 3 sinais de que sua fé está morrendo (e você nem percebeu)\n12. O que ninguém te ensinou sobre oração\n13. Por que você desiste da fé quando as coisas apertam\n14. A diferença entre religião e relacionamento com Deus\n15. Como a confissão mudou minha vida em 30 dias\n16. O erro que todo católico comete na oração\n17. Por que você não sente Deus (e como mudar isso)\n18. 5 mentiras que te afastam da fé\n19. O que Jesus faria no seu lugar agora\n20. Como transformar dor em propósito através da fé\n\n### LISTA (10)\n21. 3 coisas que aprendi perdendo tudo e encontrando Deus\n22. 5 verdades sobre fé que ninguém te conta\n23. 7 sinais de que você está vivendo no piloto automático espiritual\n24. 4 motivos para você não desistir da sua fé hoje\n25. 3 orações que mudaram minha vida completamente\n26. 5 erros que cometi como católico (e como corrigi)\n27. 3 passos para voltar à fé depois de se afastar\n28. 4 verdades duras sobre conversão que ninguém fala\n29. 5 coisas que a igreja não te prepara para enfrentar\n30. 3 razões para você acreditar mesmo quando dói\n\n### ESTILO DE VIDA (10)\n31. Perdi tudo. A fé foi o que sobrou.\n32. O dia que parei de fingir que estava bem\n33. Quando Deus te quebra para te reconstruir\n34. A oração que mudou minha vida em 48 horas\n35. Por que voltei para a igreja depois de 10 anos\n36. O momento em que entendi o que é graça\n37. A verdade sobre minha conversão que ninguém vê\n38. Como a fé me salvou do meu pior inimigo: eu mesmo\n39. O que aconteceu quando parei de negociar com Deus\n40. Por que escolhi a cruz quando podia escolher o mundo\n\n---\n\n# 🎬 ROTEIRO COMPLETO RECOMENDADO\n\n**Framework escolhido:** RAISE (Risco + Autenticidade + Identificação + Stakes + Emoção)  \n**Gancho selecionado:** #31 - \"Perdi tudo. A fé foi o que sobrou.\"  \n**Duração estimada:** 45-50 segundos\n\n---\n\n## HOOK (0-5s)\nPerdi tudo. A fé foi o que sobrou.\n\nE não foi aquela fé bonita de Instagram não.\n\n---\n\n## STAKES (5-35s) [MÍNIMO 600 CARACTERES]\n\nFoi a fé de quem acorda às 3 da manhã sem saber como vai pagar a conta. A fé de quem olha no espelho e não reconhece mais quem tá ali. Eu tinha tudo planejado, mano. Carreira, grana, relacionamento. Tudo desmoronou em 6 meses. E sabe o pior? Eu achava que era católico. Ia na missa, rezava quando lembrava, postava versículo quando tava inspirado. Mas quando a vida virou, quando eu realmente precisei, cadê a fé? Não tinha. Porque eu nunca tinha construído ela de verdade. Eu só decorava as orações. Nunca vivi elas. E aí você tá no fundo do poço, sem ninguém, sem nada, e tem duas escolhas: desistir ou se ajoelhar de verdade. Eu me ajoelhei. Mas não foi bonito. Foi desesperado. Foi real.\n\n---\n\n## PURPOSE (35-60s) [MÍNIMO 600 CARACTERES]\n\nE foi ali, no desespero, que eu entendi o que é graça. Não é você merecer. É Deus te segurar quando você não aguenta mais. Comecei a rezar o terço todo dia. Não porque eu queria. Porque eu precisava. Comecei a confessar de verdade. Não aquelas confissões genéricas. As paradas feias mesmo. E cara, a vida não melhorou da noite pro dia não. Mas EU mudei. Porque a fé não é sobre Deus te dar o que você quer. É sobre você confiar mesmo quando não entende. Hoje eu tenho menos do que tinha antes. Mas tenho paz. Tenho propósito. Tenho certeza de que não tô sozinho. E se você tá passando por isso agora, se você perdeu tudo e tá se perguntando cadê Deus, eu te digo: Ele tá aí. Esperando você parar de fingir que tá bem e se ajoelhar de verdade.\n\n---\n\n## CTA (60-65s)\n\nSe isso fez sentido, me segue. Tem mais história pra contar.\n\n---\n\n# 📊 CHECKLIST DE QUALIDADE\n\n✅ **Hook para o scroll?** SIM - Contraste imediato (perdi tudo vs. fé sobrou)  \n✅ **Risco claro e crível?** SIM - Perda financeira, emocional e espiritual  \n✅ **Tensão real?** SIM - Escolha entre desistir ou se ajoelhar  \n✅ **Propósito conecta emocionalmente?** SIM - Fala com quem está no fundo do poço  \n✅ **CTA soa como convite?** SIM - \"Se isso fez sentido\" = identificação, não súplica\n\n---\n\n**Formato:** Direto pra câmera (testemunho cru estilo iPhone)  \n**Tom:** Vulnerável, real, sem filtro  \n**Duração:** 45-50 segundos  \n**Objetivo:** Conexão emocional profunda + autoridade espiritual autêntica"
+          }
+        ]
+      }
+    },
+    {
+      "method": "GET",
+      "url": "/api/my-business",
+      "status": 200,
+      "post_data": null,
+      "body": {
+        "business": null
+      }
+    },
+    {
+      "method": "GET",
+      "url": "/api/my-business",
+      "status": 200,
+      "post_data": null,
+      "body": {
+        "business": null
+      }
+    },
+    {
+      "method": "GET",
+      "url": "/api/chat/history/conteudo/storytelling",
+      "status": 200,
+      "post_data": null,
+      "body": {
+        "messages": [
+          {
+            "role": "user",
+            "content": "Crie uma legenda curta sobre fe catolica."
+          },
+          {
+            "role": "assistant",
+            "content": "# 🎯 ANÁLISE DO TEMA\n\n**Tema identificado:** Fé católica  \n**Tipo de conteúdo:** Espiritual/Religioso  \n**Objetivo:** Criar conexão emocional através da vulnerabilidade e propósito\n\n---\n\n# 📋 40 GANCHOS CRIADOS\n\n### OPINIÃO CONTROVERSA (10)\n1. A maioria das pessoas vai à missa, mas não vive a fé.\n2. Você reza quando precisa, mas esquece quando está bem.\n3. Ser católico não é ir à igreja. É carregar a cruz todo dia.\n4. Ninguém fala, mas a fé dói antes de libertar.\n5. Você pede milagre, mas não aceita o tempo de Deus.\n6. A verdade que ninguém conta: fé sem ação é ilusão.\n7. Católico de domingo não sobrevive segunda-feira.\n8. Você quer paz, mas não quer perdoar.\n9. Rezar o terço é fácil. Difícil é viver o que ele ensina.\n10. A fé que você mostra nas redes não é a que você vive em casa.\n\n### EDUCACIONAL (10)\n11. 3 sinais de que sua fé está morrendo (e você nem percebeu)\n12. O que ninguém te ensinou sobre oração\n13. Por que você desiste da fé quando as coisas apertam\n14. A diferença entre religião e relacionamento com Deus\n15. Como a confissão mudou minha vida em 30 dias\n16. O erro que todo católico comete na oração\n17. Por que você não sente Deus (e como mudar isso)\n18. 5 mentiras que te afastam da fé\n19. O que Jesus faria no seu lugar agora\n20. Como transformar dor em propósito através da fé\n\n### LISTA (10)\n21. 3 coisas que aprendi perdendo tudo e encontrando Deus\n22. 5 verdades sobre fé que ninguém te conta\n23. 7 sinais de que você está vivendo no piloto automático espiritual\n24. 4 motivos para você não desistir da sua fé hoje\n25. 3 orações que mudaram minha vida completamente\n26. 5 erros que cometi como católico (e como corrigi)\n27. 3 passos para voltar à fé depois de se afastar\n28. 4 verdades duras sobre conversão que ninguém fala\n29. 5 coisas que a igreja não te prepara para enfrentar\n30. 3 razões para você acreditar mesmo quando dói\n\n### ESTILO DE VIDA (10)\n31. Perdi tudo. A fé foi o que sobrou.\n32. O dia que parei de fingir que estava bem\n33. Quando Deus te quebra para te reconstruir\n34. A oração que mudou minha vida em 48 horas\n35. Por que voltei para a igreja depois de 10 anos\n36. O momento em que entendi o que é graça\n37. A verdade sobre minha conversão que ninguém vê\n38. Como a fé me salvou do meu pior inimigo: eu mesmo\n39. O que aconteceu quando parei de negociar com Deus\n40. Por que escolhi a cruz quando podia escolher o mundo\n\n---\n\n# 🎬 ROTEIRO COMPLETO RECOMENDADO\n\n**Framework escolhido:** RAISE (Risco + Autenticidade + Identificação + Stakes + Emoção)  \n**Gancho selecionado:** #31 - \"Perdi tudo. A fé foi o que sobrou.\"  \n**Duração estimada:** 45-50 segundos\n\n---\n\n## HOOK (0-5s)\nPerdi tudo. A fé foi o que sobrou.\n\nE não foi aquela fé bonita de Instagram não.\n\n---\n\n## STAKES (5-35s) [MÍNIMO 600 CARACTERES]\n\nFoi a fé de quem acorda às 3 da manhã sem saber como vai pagar a conta. A fé de quem olha no espelho e não reconhece mais quem tá ali. Eu tinha tudo planejado, mano. Carreira, grana, relacionamento. Tudo desmoronou em 6 meses. E sabe o pior? Eu achava que era católico. Ia na missa, rezava quando lembrava, postava versículo quando tava inspirado. Mas quando a vida virou, quando eu realmente precisei, cadê a fé? Não tinha. Porque eu nunca tinha construído ela de verdade. Eu só decorava as orações. Nunca vivi elas. E aí você tá no fundo do poço, sem ninguém, sem nada, e tem duas escolhas: desistir ou se ajoelhar de verdade. Eu me ajoelhei. Mas não foi bonito. Foi desesperado. Foi real.\n\n---\n\n## PURPOSE (35-60s) [MÍNIMO 600 CARACTERES]\n\nE foi ali, no desespero, que eu entendi o que é graça. Não é você merecer. É Deus te segurar quando você não aguenta mais. Comecei a rezar o terço todo dia. Não porque eu queria. Porque eu precisava. Comecei a confessar de verdade. Não aquelas confissões genéricas. As paradas feias mesmo. E cara, a vida não melhorou da noite pro dia não. Mas EU mudei. Porque a fé não é sobre Deus te dar o que você quer. É sobre você confiar mesmo quando não entende. Hoje eu tenho menos do que tinha antes. Mas tenho paz. Tenho propósito. Tenho certeza de que não tô sozinho. E se você tá passando por isso agora, se você perdeu tudo e tá se perguntando cadê Deus, eu te digo: Ele tá aí. Esperando você parar de fingir que tá bem e se ajoelhar de verdade.\n\n---\n\n## CTA (60-65s)\n\nSe isso fez sentido, me segue. Tem mais história pra contar.\n\n---\n\n# 📊 CHECKLIST DE QUALIDADE\n\n✅ **Hook para o scroll?** SIM - Contraste imediato (perdi tudo vs. fé sobrou)  \n✅ **Risco claro e crível?** SIM - Perda financeira, emocional e espiritual  \n✅ **Tensão real?** SIM - Escolha entre desistir ou se ajoelhar  \n✅ **Propósito conecta emocionalmente?** SIM - Fala com quem está no fundo do poço  \n✅ **CTA soa como convite?** SIM - \"Se isso fez sentido\" = identificação, não súplica\n\n---\n\n**Formato:** Direto pra câmera (testemunho cru estilo iPhone)  \n**Tom:** Vulnerável, real, sem filtro  \n**Duração:** 45-50 segundos  \n**Objetivo:** Conexão emocional profunda + autoridade espiritual autêntica"
+          }
+        ]
+      }
+    },
+    {
+      "method": "GET",
+      "url": "/api/my-business",
+      "status": 200,
+      "post_data": null,
+      "body": {
+        "business": null
+      }
+    },
+    {
+      "method": "GET",
+      "url": "/api/chat/history/conteudo/storytelling",
+      "status": 200,
+      "post_data": null,
+      "body": {
+        "messages": [
+          {
+            "role": "user",
+            "content": "Crie uma legenda curta sobre fe catolica."
+          },
+          {
+            "role": "assistant",
+            "content": "# 🎯 ANÁLISE DO TEMA\n\n**Tema identificado:** Fé católica  \n**Tipo de conteúdo:** Espiritual/Religioso  \n**Objetivo:** Criar conexão emocional através da vulnerabilidade e propósito\n\n---\n\n# 📋 40 GANCHOS CRIADOS\n\n### OPINIÃO CONTROVERSA (10)\n1. A maioria das pessoas vai à missa, mas não vive a fé.\n2. Você reza quando precisa, mas esquece quando está bem.\n3. Ser católico não é ir à igreja. É carregar a cruz todo dia.\n4. Ninguém fala, mas a fé dói antes de libertar.\n5. Você pede milagre, mas não aceita o tempo de Deus.\n6. A verdade que ninguém conta: fé sem ação é ilusão.\n7. Católico de domingo não sobrevive segunda-feira.\n8. Você quer paz, mas não quer perdoar.\n9. Rezar o terço é fácil. Difícil é viver o que ele ensina.\n10. A fé que você mostra nas redes não é a que você vive em casa.\n\n### EDUCACIONAL (10)\n11. 3 sinais de que sua fé está morrendo (e você nem percebeu)\n12. O que ninguém te ensinou sobre oração\n13. Por que você desiste da fé quando as coisas apertam\n14. A diferença entre religião e relacionamento com Deus\n15. Como a confissão mudou minha vida em 30 dias\n16. O erro que todo católico comete na oração\n17. Por que você não sente Deus (e como mudar isso)\n18. 5 mentiras que te afastam da fé\n19. O que Jesus faria no seu lugar agora\n20. Como transformar dor em propósito através da fé\n\n### LISTA (10)\n21. 3 coisas que aprendi perdendo tudo e encontrando Deus\n22. 5 verdades sobre fé que ninguém te conta\n23. 7 sinais de que você está vivendo no piloto automático espiritual\n24. 4 motivos para você não desistir da sua fé hoje\n25. 3 orações que mudaram minha vida completamente\n26. 5 erros que cometi como católico (e como corrigi)\n27. 3 passos para voltar à fé depois de se afastar\n28. 4 verdades duras sobre conversão que ninguém fala\n29. 5 coisas que a igreja não te prepara para enfrentar\n30. 3 razões para você acreditar mesmo quando dói\n\n### ESTILO DE VIDA (10)\n31. Perdi tudo. A fé foi o que sobrou.\n32. O dia que parei de fingir que estava bem\n33. Quando Deus te quebra para te reconstruir\n34. A oração que mudou minha vida em 48 horas\n35. Por que voltei para a igreja depois de 10 anos\n36. O momento em que entendi o que é graça\n37. A verdade sobre minha conversão que ninguém vê\n38. Como a fé me salvou do meu pior inimigo: eu mesmo\n39. O que aconteceu quando parei de negociar com Deus\n40. Por que escolhi a cruz quando podia escolher o mundo\n\n---\n\n# 🎬 ROTEIRO COMPLETO RECOMENDADO\n\n**Framework escolhido:** RAISE (Risco + Autenticidade + Identificação + Stakes + Emoção)  \n**Gancho selecionado:** #31 - \"Perdi tudo. A fé foi o que sobrou.\"  \n**Duração estimada:** 45-50 segundos\n\n---\n\n## HOOK (0-5s)\nPerdi tudo. A fé foi o que sobrou.\n\nE não foi aquela fé bonita de Instagram não.\n\n---\n\n## STAKES (5-35s) [MÍNIMO 600 CARACTERES]\n\nFoi a fé de quem acorda às 3 da manhã sem saber como vai pagar a conta. A fé de quem olha no espelho e não reconhece mais quem tá ali. Eu tinha tudo planejado, mano. Carreira, grana, relacionamento. Tudo desmoronou em 6 meses. E sabe o pior? Eu achava que era católico. Ia na missa, rezava quando lembrava, postava versículo quando tava inspirado. Mas quando a vida virou, quando eu realmente precisei, cadê a fé? Não tinha. Porque eu nunca tinha construído ela de verdade. Eu só decorava as orações. Nunca vivi elas. E aí você tá no fundo do poço, sem ninguém, sem nada, e tem duas escolhas: desistir ou se ajoelhar de verdade. Eu me ajoelhei. Mas não foi bonito. Foi desesperado. Foi real.\n\n---\n\n## PURPOSE (35-60s) [MÍNIMO 600 CARACTERES]\n\nE foi ali, no desespero, que eu entendi o que é graça. Não é você merecer. É Deus te segurar quando você não aguenta mais. Comecei a rezar o terço todo dia. Não porque eu queria. Porque eu precisava. Comecei a confessar de verdade. Não aquelas confissões genéricas. As paradas feias mesmo. E cara, a vida não melhorou da noite pro dia não. Mas EU mudei. Porque a fé não é sobre Deus te dar o que você quer. É sobre você confiar mesmo quando não entende. Hoje eu tenho menos do que tinha antes. Mas tenho paz. Tenho propósito. Tenho certeza de que não tô sozinho. E se você tá passando por isso agora, se você perdeu tudo e tá se perguntando cadê Deus, eu te digo: Ele tá aí. Esperando você parar de fingir que tá bem e se ajoelhar de verdade.\n\n---\n\n## CTA (60-65s)\n\nSe isso fez sentido, me segue. Tem mais história pra contar.\n\n---\n\n# 📊 CHECKLIST DE QUALIDADE\n\n✅ **Hook para o scroll?** SIM - Contraste imediato (perdi tudo vs. fé sobrou)  \n✅ **Risco claro e crível?** SIM - Perda financeira, emocional e espiritual  \n✅ **Tensão real?** SIM - Escolha entre desistir ou se ajoelhar  \n✅ **Propósito conecta emocionalmente?** SIM - Fala com quem está no fundo do poço  \n✅ **CTA soa como convite?** SIM - \"Se isso fez sentido\" = identificação, não súplica\n\n---\n\n**Formato:** Direto pra câmera (testemunho cru estilo iPhone)  \n**Tom:** Vulnerável, real, sem filtro  \n**Duração:** 45-50 segundos  \n**Objetivo:** Conexão emocional profunda + autoridade espiritual autêntica"
+          }
+        ]
+      }
+    },
+    {
+      "method": "GET",
+      "url": "/api/chat/history/conteudo/storytelling",
+      "status": 200,
+      "post_data": null,
+      "body": {
+        "messages": [
+          {
+            "role": "user",
+            "content": "Crie uma legenda curta sobre fe catolica."
+          },
+          {
+            "role": "assistant",
+            "content": "# 🎯 ANÁLISE DO TEMA\n\n**Tema identificado:** Fé católica  \n**Tipo de conteúdo:** Espiritual/Religioso  \n**Objetivo:** Criar conexão emocional através da vulnerabilidade e propósito\n\n---\n\n# 📋 40 GANCHOS CRIADOS\n\n### OPINIÃO CONTROVERSA (10)\n1. A maioria das pessoas vai à missa, mas não vive a fé.\n2. Você reza quando precisa, mas esquece quando está bem.\n3. Ser católico não é ir à igreja. É carregar a cruz todo dia.\n4. Ninguém fala, mas a fé dói antes de libertar.\n5. Você pede milagre, mas não aceita o tempo de Deus.\n6. A verdade que ninguém conta: fé sem ação é ilusão.\n7. Católico de domingo não sobrevive segunda-feira.\n8. Você quer paz, mas não quer perdoar.\n9. Rezar o terço é fácil. Difícil é viver o que ele ensina.\n10. A fé que você mostra nas redes não é a que você vive em casa.\n\n### EDUCACIONAL (10)\n11. 3 sinais de que sua fé está morrendo (e você nem percebeu)\n12. O que ninguém te ensinou sobre oração\n13. Por que você desiste da fé quando as coisas apertam\n14. A diferença entre religião e relacionamento com Deus\n15. Como a confissão mudou minha vida em 30 dias\n16. O erro que todo católico comete na oração\n17. Por que você não sente Deus (e como mudar isso)\n18. 5 mentiras que te afastam da fé\n19. O que Jesus faria no seu lugar agora\n20. Como transformar dor em propósito através da fé\n\n### LISTA (10)\n21. 3 coisas que aprendi perdendo tudo e encontrando Deus\n22. 5 verdades sobre fé que ninguém te conta\n23. 7 sinais de que você está vivendo no piloto automático espiritual\n24. 4 motivos para você não desistir da sua fé hoje\n25. 3 orações que mudaram minha vida completamente\n26. 5 erros que cometi como católico (e como corrigi)\n27. 3 passos para voltar à fé depois de se afastar\n28. 4 verdades duras sobre conversão que ninguém fala\n29. 5 coisas que a igreja não te prepara para enfrentar\n30. 3 razões para você acreditar mesmo quando dói\n\n### ESTILO DE VIDA (10)\n31. Perdi tudo. A fé foi o que sobrou.\n32. O dia que parei de fingir que estava bem\n33. Quando Deus te quebra para te reconstruir\n34. A oração que mudou minha vida em 48 horas\n35. Por que voltei para a igreja depois de 10 anos\n36. O momento em que entendi o que é graça\n37. A verdade sobre minha conversão que ninguém vê\n38. Como a fé me salvou do meu pior inimigo: eu mesmo\n39. O que aconteceu quando parei de negociar com Deus\n40. Por que escolhi a cruz quando podia escolher o mundo\n\n---\n\n# 🎬 ROTEIRO COMPLETO RECOMENDADO\n\n**Framework escolhido:** RAISE (Risco + Autenticidade + Identificação + Stakes + Emoção)  \n**Gancho selecionado:** #31 - \"Perdi tudo. A fé foi o que sobrou.\"  \n**Duração estimada:** 45-50 segundos\n\n---\n\n## HOOK (0-5s)\nPerdi tudo. A fé foi o que sobrou.\n\nE não foi aquela fé bonita de Instagram não.\n\n---\n\n## STAKES (5-35s) [MÍNIMO 600 CARACTERES]\n\nFoi a fé de quem acorda às 3 da manhã sem saber como vai pagar a conta. A fé de quem olha no espelho e não reconhece mais quem tá ali. Eu tinha tudo planejado, mano. Carreira, grana, relacionamento. Tudo desmoronou em 6 meses. E sabe o pior? Eu achava que era católico. Ia na missa, rezava quando lembrava, postava versículo quando tava inspirado. Mas quando a vida virou, quando eu realmente precisei, cadê a fé? Não tinha. Porque eu nunca tinha construído ela de verdade. Eu só decorava as orações. Nunca vivi elas. E aí você tá no fundo do poço, sem ninguém, sem nada, e tem duas escolhas: desistir ou se ajoelhar de verdade. Eu me ajoelhei. Mas não foi bonito. Foi desesperado. Foi real.\n\n---\n\n## PURPOSE (35-60s) [MÍNIMO 600 CARACTERES]\n\nE foi ali, no desespero, que eu entendi o que é graça. Não é você merecer. É Deus te segurar quando você não aguenta mais. Comecei a rezar o terço todo dia. Não porque eu queria. Porque eu precisava. Comecei a confessar de verdade. Não aquelas confissões genéricas. As paradas feias mesmo. E cara, a vida não melhorou da noite pro dia não. Mas EU mudei. Porque a fé não é sobre Deus te dar o que você quer. É sobre você confiar mesmo quando não entende. Hoje eu tenho menos do que tinha antes. Mas tenho paz. Tenho propósito. Tenho certeza de que não tô sozinho. E se você tá passando por isso agora, se você perdeu tudo e tá se perguntando cadê Deus, eu te digo: Ele tá aí. Esperando você parar de fingir que tá bem e se ajoelhar de verdade.\n\n---\n\n## CTA (60-65s)\n\nSe isso fez sentido, me segue. Tem mais história pra contar.\n\n---\n\n# 📊 CHECKLIST DE QUALIDADE\n\n✅ **Hook para o scroll?** SIM - Contraste imediato (perdi tudo vs. fé sobrou)  \n✅ **Risco claro e crível?** SIM - Perda financeira, emocional e espiritual  \n✅ **Tensão real?** SIM - Escolha entre desistir ou se ajoelhar  \n✅ **Propósito conecta emocionalmente?** SIM - Fala com quem está no fundo do poço  \n✅ **CTA soa como convite?** SIM - \"Se isso fez sentido\" = identificação, não súplica\n\n---\n\n**Formato:** Direto pra câmera (testemunho cru estilo iPhone)  \n**Tom:** Vulnerável, real, sem filtro  \n**Duração:** 45-50 segundos  \n**Objetivo:** Conexão emocional profunda + autoridade espiritual autêntica"
+          }
+        ]
+      }
+    },
+    {
+      "method": "GET",
+      "url": "/api/my-business",
+      "status": 200,
+      "post_data": null,
+      "body": {
+        "business": null
+      }
+    },
+    {
+      "method": "GET",
+      "url": "/api/my-business",
+      "status": 200,
+      "post_data": null,
+      "body": {
+        "business": null
+      }
+    },
+    {
+      "method": "GET",
+      "url": "/api/chat/history/conteudo/storytelling",
+      "status": 200,
+      "post_data": null,
+      "body": {
+        "messages": [
+          {
+            "role": "user",
+            "content": "Crie uma legenda curta sobre fe catolica."
+          },
+          {
+            "role": "assistant",
+            "content": "# 🎯 ANÁLISE DO TEMA\n\n**Tema identificado:** Fé católica  \n**Tipo de conteúdo:** Espiritual/Religioso  \n**Objetivo:** Criar conexão emocional através da vulnerabilidade e propósito\n\n---\n\n# 📋 40 GANCHOS CRIADOS\n\n### OPINIÃO CONTROVERSA (10)\n1. A maioria das pessoas vai à missa, mas não vive a fé.\n2. Você reza quando precisa, mas esquece quando está bem.\n3. Ser católico não é ir à igreja. É carregar a cruz todo dia.\n4. Ninguém fala, mas a fé dói antes de libertar.\n5. Você pede milagre, mas não aceita o tempo de Deus.\n6. A verdade que ninguém conta: fé sem ação é ilusão.\n7. Católico de domingo não sobrevive segunda-feira.\n8. Você quer paz, mas não quer perdoar.\n9. Rezar o terço é fácil. Difícil é viver o que ele ensina.\n10. A fé que você mostra nas redes não é a que você vive em casa.\n\n### EDUCACIONAL (10)\n11. 3 sinais de que sua fé está morrendo (e você nem percebeu)\n12. O que ninguém te ensinou sobre oração\n13. Por que você desiste da fé quando as coisas apertam\n14. A diferença entre religião e relacionamento com Deus\n15. Como a confissão mudou minha vida em 30 dias\n16. O erro que todo católico comete na oração\n17. Por que você não sente Deus (e como mudar isso)\n18. 5 mentiras que te afastam da fé\n19. O que Jesus faria no seu lugar agora\n20. Como transformar dor em propósito através da fé\n\n### LISTA (10)\n21. 3 coisas que aprendi perdendo tudo e encontrando Deus\n22. 5 verdades sobre fé que ninguém te conta\n23. 7 sinais de que você está vivendo no piloto automático espiritual\n24. 4 motivos para você não desistir da sua fé hoje\n25. 3 orações que mudaram minha vida completamente\n26. 5 erros que cometi como católico (e como corrigi)\n27. 3 passos para voltar à fé depois de se afastar\n28. 4 verdades duras sobre conversão que ninguém fala\n29. 5 coisas que a igreja não te prepara para enfrentar\n30. 3 razões para você acreditar mesmo quando dói\n\n### ESTILO DE VIDA (10)\n31. Perdi tudo. A fé foi o que sobrou.\n32. O dia que parei de fingir que estava bem\n33. Quando Deus te quebra para te reconstruir\n34. A oração que mudou minha vida em 48 horas\n35. Por que voltei para a igreja depois de 10 anos\n36. O momento em que entendi o que é graça\n37. A verdade sobre minha conversão que ninguém vê\n38. Como a fé me salvou do meu pior inimigo: eu mesmo\n39. O que aconteceu quando parei de negociar com Deus\n40. Por que escolhi a cruz quando podia escolher o mundo\n\n---\n\n# 🎬 ROTEIRO COMPLETO RECOMENDADO\n\n**Framework escolhido:** RAISE (Risco + Autenticidade + Identificação + Stakes + Emoção)  \n**Gancho selecionado:** #31 - \"Perdi tudo. A fé foi o que sobrou.\"  \n**Duração estimada:** 45-50 segundos\n\n---\n\n## HOOK (0-5s)\nPerdi tudo. A fé foi o que sobrou.\n\nE não foi aquela fé bonita de Instagram não.\n\n---\n\n## STAKES (5-35s) [MÍNIMO 600 CARACTERES]\n\nFoi a fé de quem acorda às 3 da manhã sem saber como vai pagar a conta. A fé de quem olha no espelho e não reconhece mais quem tá ali. Eu tinha tudo planejado, mano. Carreira, grana, relacionamento. Tudo desmoronou em 6 meses. E sabe o pior? Eu achava que era católico. Ia na missa, rezava quando lembrava, postava versículo quando tava inspirado. Mas quando a vida virou, quando eu realmente precisei, cadê a fé? Não tinha. Porque eu nunca tinha construído ela de verdade. Eu só decorava as orações. Nunca vivi elas. E aí você tá no fundo do poço, sem ninguém, sem nada, e tem duas escolhas: desistir ou se ajoelhar de verdade. Eu me ajoelhei. Mas não foi bonito. Foi desesperado. Foi real.\n\n---\n\n## PURPOSE (35-60s) [MÍNIMO 600 CARACTERES]\n\nE foi ali, no desespero, que eu entendi o que é graça. Não é você merecer. É Deus te segurar quando você não aguenta mais. Comecei a rezar o terço todo dia. Não porque eu queria. Porque eu precisava. Comecei a confessar de verdade. Não aquelas confissões genéricas. As paradas feias mesmo. E cara, a vida não melhorou da noite pro dia não. Mas EU mudei. Porque a fé não é sobre Deus te dar o que você quer. É sobre você confiar mesmo quando não entende. Hoje eu tenho menos do que tinha antes. Mas tenho paz. Tenho propósito. Tenho certeza de que não tô sozinho. E se você tá passando por isso agora, se você perdeu tudo e tá se perguntando cadê Deus, eu te digo: Ele tá aí. Esperando você parar de fingir que tá bem e se ajoelhar de verdade.\n\n---\n\n## CTA (60-65s)\n\nSe isso fez sentido, me segue. Tem mais história pra contar.\n\n---\n\n# 📊 CHECKLIST DE QUALIDADE\n\n✅ **Hook para o scroll?** SIM - Contraste imediato (perdi tudo vs. fé sobrou)  \n✅ **Risco claro e crível?** SIM - Perda financeira, emocional e espiritual  \n✅ **Tensão real?** SIM - Escolha entre desistir ou se ajoelhar  \n✅ **Propósito conecta emocionalmente?** SIM - Fala com quem está no fundo do poço  \n✅ **CTA soa como convite?** SIM - \"Se isso fez sentido\" = identificação, não súplica\n\n---\n\n**Formato:** Direto pra câmera (testemunho cru estilo iPhone)  \n**Tom:** Vulnerável, real, sem filtro  \n**Duração:** 45-50 segundos  \n**Objetivo:** Conexão emocional profunda + autoridade espiritual autêntica"
+          }
+        ]
+      }
+    },
+    {
+      "method": "GET",
+      "url": "/api/my-business",
+      "status": 200,
+      "post_data": null,
+      "body": {
+        "business": null
+      }
+    },
+    {
+      "method": "GET",
+      "url": "/api/chat/history/conteudo/storytelling",
+      "status": 200,
+      "post_data": null,
+      "body": {
+        "messages": [
+          {
+            "role": "user",
+            "content": "Crie uma legenda curta sobre fe catolica."
+          },
+          {
+            "role": "assistant",
+            "content": "# 🎯 ANÁLISE DO TEMA\n\n**Tema identificado:** Fé católica  \n**Tipo de conteúdo:** Espiritual/Religioso  \n**Objetivo:** Criar conexão emocional através da vulnerabilidade e propósito\n\n---\n\n# 📋 40 GANCHOS CRIADOS\n\n### OPINIÃO CONTROVERSA (10)\n1. A maioria das pessoas vai à missa, mas não vive a fé.\n2. Você reza quando precisa, mas esquece quando está bem.\n3. Ser católico não é ir à igreja. É carregar a cruz todo dia.\n4. Ninguém fala, mas a fé dói antes de libertar.\n5. Você pede milagre, mas não aceita o tempo de Deus.\n6. A verdade que ninguém conta: fé sem ação é ilusão.\n7. Católico de domingo não sobrevive segunda-feira.\n8. Você quer paz, mas não quer perdoar.\n9. Rezar o terço é fácil. Difícil é viver o que ele ensina.\n10. A fé que você mostra nas redes não é a que você vive em casa.\n\n### EDUCACIONAL (10)\n11. 3 sinais de que sua fé está morrendo (e você nem percebeu)\n12. O que ninguém te ensinou sobre oração\n13. Por que você desiste da fé quando as coisas apertam\n14. A diferença entre religião e relacionamento com Deus\n15. Como a confissão mudou minha vida em 30 dias\n16. O erro que todo católico comete na oração\n17. Por que você não sente Deus (e como mudar isso)\n18. 5 mentiras que te afastam da fé\n19. O que Jesus faria no seu lugar agora\n20. Como transformar dor em propósito através da fé\n\n### LISTA (10)\n21. 3 coisas que aprendi perdendo tudo e encontrando Deus\n22. 5 verdades sobre fé que ninguém te conta\n23. 7 sinais de que você está vivendo no piloto automático espiritual\n24. 4 motivos para você não desistir da sua fé hoje\n25. 3 orações que mudaram minha vida completamente\n26. 5 erros que cometi como católico (e como corrigi)\n27. 3 passos para voltar à fé depois de se afastar\n28. 4 verdades duras sobre conversão que ninguém fala\n29. 5 coisas que a igreja não te prepara para enfrentar\n30. 3 razões para você acreditar mesmo quando dói\n\n### ESTILO DE VIDA (10)\n31. Perdi tudo. A fé foi o que sobrou.\n32. O dia que parei de fingir que estava bem\n33. Quando Deus te quebra para te reconstruir\n34. A oração que mudou minha vida em 48 horas\n35. Por que voltei para a igreja depois de 10 anos\n36. O momento em que entendi o que é graça\n37. A verdade sobre minha conversão que ninguém vê\n38. Como a fé me salvou do meu pior inimigo: eu mesmo\n39. O que aconteceu quando parei de negociar com Deus\n40. Por que escolhi a cruz quando podia escolher o mundo\n\n---\n\n# 🎬 ROTEIRO COMPLETO RECOMENDADO\n\n**Framework escolhido:** RAISE (Risco + Autenticidade + Identificação + Stakes + Emoção)  \n**Gancho selecionado:** #31 - \"Perdi tudo. A fé foi o que sobrou.\"  \n**Duração estimada:** 45-50 segundos\n\n---\n\n## HOOK (0-5s)\nPerdi tudo. A fé foi o que sobrou.\n\nE não foi aquela fé bonita de Instagram não.\n\n---\n\n## STAKES (5-35s) [MÍNIMO 600 CARACTERES]\n\nFoi a fé de quem acorda às 3 da manhã sem saber como vai pagar a conta. A fé de quem olha no espelho e não reconhece mais quem tá ali. Eu tinha tudo planejado, mano. Carreira, grana, relacionamento. Tudo desmoronou em 6 meses. E sabe o pior? Eu achava que era católico. Ia na missa, rezava quando lembrava, postava versículo quando tava inspirado. Mas quando a vida virou, quando eu realmente precisei, cadê a fé? Não tinha. Porque eu nunca tinha construído ela de verdade. Eu só decorava as orações. Nunca vivi elas. E aí você tá no fundo do poço, sem ninguém, sem nada, e tem duas escolhas: desistir ou se ajoelhar de verdade. Eu me ajoelhei. Mas não foi bonito. Foi desesperado. Foi real.\n\n---\n\n## PURPOSE (35-60s) [MÍNIMO 600 CARACTERES]\n\nE foi ali, no desespero, que eu entendi o que é graça. Não é você merecer. É Deus te segurar quando você não aguenta mais. Comecei a rezar o terço todo dia. Não porque eu queria. Porque eu precisava. Comecei a confessar de verdade. Não aquelas confissões genéricas. As paradas feias mesmo. E cara, a vida não melhorou da noite pro dia não. Mas EU mudei. Porque a fé não é sobre Deus te dar o que você quer. É sobre você confiar mesmo quando não entende. Hoje eu tenho menos do que tinha antes. Mas tenho paz. Tenho propósito. Tenho certeza de que não tô sozinho. E se você tá passando por isso agora, se você perdeu tudo e tá se perguntando cadê Deus, eu te digo: Ele tá aí. Esperando você parar de fingir que tá bem e se ajoelhar de verdade.\n\n---\n\n## CTA (60-65s)\n\nSe isso fez sentido, me segue. Tem mais história pra contar.\n\n---\n\n# 📊 CHECKLIST DE QUALIDADE\n\n✅ **Hook para o scroll?** SIM - Contraste imediato (perdi tudo vs. fé sobrou)  \n✅ **Risco claro e crível?** SIM - Perda financeira, emocional e espiritual  \n✅ **Tensão real?** SIM - Escolha entre desistir ou se ajoelhar  \n✅ **Propósito conecta emocionalmente?** SIM - Fala com quem está no fundo do poço  \n✅ **CTA soa como convite?** SIM - \"Se isso fez sentido\" = identificação, não súplica\n\n---\n\n**Formato:** Direto pra câmera (testemunho cru estilo iPhone)  \n**Tom:** Vulnerável, real, sem filtro  \n**Duração:** 45-50 segundos  \n**Objetivo:** Conexão emocional profunda + autoridade espiritual autêntica"
+          }
+        ]
+      }
+    },
+    {
+      "method": "GET",
+      "url": "/api/chat/history/conteudo/storytelling",
+      "status": 200,
+      "post_data": null,
+      "body": {
+        "messages": [
+          {
+            "role": "user",
+            "content": "Crie uma legenda curta sobre fe catolica."
+          },
+          {
+            "role": "assistant",
+            "content": "# 🎯 ANÁLISE DO TEMA\n\n**Tema identificado:** Fé católica  \n**Tipo de conteúdo:** Espiritual/Religioso  \n**Objetivo:** Criar conexão emocional através da vulnerabilidade e propósito\n\n---\n\n# 📋 40 GANCHOS CRIADOS\n\n### OPINIÃO CONTROVERSA (10)\n1. A maioria das pessoas vai à missa, mas não vive a fé.\n2. Você reza quando precisa, mas esquece quando está bem.\n3. Ser católico não é ir à igreja. É carregar a cruz todo dia.\n4. Ninguém fala, mas a fé dói antes de libertar.\n5. Você pede milagre, mas não aceita o tempo de Deus.\n6. A verdade que ninguém conta: fé sem ação é ilusão.\n7. Católico de domingo não sobrevive segunda-feira.\n8. Você quer paz, mas não quer perdoar.\n9. Rezar o terço é fácil. Difícil é viver o que ele ensina.\n10. A fé que você mostra nas redes não é a que você vive em casa.\n\n### EDUCACIONAL (10)\n11. 3 sinais de que sua fé está morrendo (e você nem percebeu)\n12. O que ninguém te ensinou sobre oração\n13. Por que você desiste da fé quando as coisas apertam\n14. A diferença entre religião e relacionamento com Deus\n15. Como a confissão mudou minha vida em 30 dias\n16. O erro que todo católico comete na oração\n17. Por que você não sente Deus (e como mudar isso)\n18. 5 mentiras que te afastam da fé\n19. O que Jesus faria no seu lugar agora\n20. Como transformar dor em propósito através da fé\n\n### LISTA (10)\n21. 3 coisas que aprendi perdendo tudo e encontrando Deus\n22. 5 verdades sobre fé que ninguém te conta\n23. 7 sinais de que você está vivendo no piloto automático espiritual\n24. 4 motivos para você não desistir da sua fé hoje\n25. 3 orações que mudaram minha vida completamente\n26. 5 erros que cometi como católico (e como corrigi)\n27. 3 passos para voltar à fé depois de se afastar\n28. 4 verdades duras sobre conversão que ninguém fala\n29. 5 coisas que a igreja não te prepara para enfrentar\n30. 3 razões para você acreditar mesmo quando dói\n\n### ESTILO DE VIDA (10)\n31. Perdi tudo. A fé foi o que sobrou.\n32. O dia que parei de fingir que estava bem\n33. Quando Deus te quebra para te reconstruir\n34. A oração que mudou minha vida em 48 horas\n35. Por que voltei para a igreja depois de 10 anos\n36. O momento em que entendi o que é graça\n37. A verdade sobre minha conversão que ninguém vê\n38. Como a fé me salvou do meu pior inimigo: eu mesmo\n39. O que aconteceu quando parei de negociar com Deus\n40. Por que escolhi a cruz quando podia escolher o mundo\n\n---\n\n# 🎬 ROTEIRO COMPLETO RECOMENDADO\n\n**Framework escolhido:** RAISE (Risco + Autenticidade + Identificação + Stakes + Emoção)  \n**Gancho selecionado:** #31 - \"Perdi tudo. A fé foi o que sobrou.\"  \n**Duração estimada:** 45-50 segundos\n\n---\n\n## HOOK (0-5s)\nPerdi tudo. A fé foi o que sobrou.\n\nE não foi aquela fé bonita de Instagram não.\n\n---\n\n## STAKES (5-35s) [MÍNIMO 600 CARACTERES]\n\nFoi a fé de quem acorda às 3 da manhã sem saber como vai pagar a conta. A fé de quem olha no espelho e não reconhece mais quem tá ali. Eu tinha tudo planejado, mano. Carreira, grana, relacionamento. Tudo desmoronou em 6 meses. E sabe o pior? Eu achava que era católico. Ia na missa, rezava quando lembrava, postava versículo quando tava inspirado. Mas quando a vida virou, quando eu realmente precisei, cadê a fé? Não tinha. Porque eu nunca tinha construído ela de verdade. Eu só decorava as orações. Nunca vivi elas. E aí você tá no fundo do poço, sem ninguém, sem nada, e tem duas escolhas: desistir ou se ajoelhar de verdade. Eu me ajoelhei. Mas não foi bonito. Foi desesperado. Foi real.\n\n---\n\n## PURPOSE (35-60s) [MÍNIMO 600 CARACTERES]\n\nE foi ali, no desespero, que eu entendi o que é graça. Não é você merecer. É Deus te segurar quando você não aguenta mais. Comecei a rezar o terço todo dia. Não porque eu queria. Porque eu precisava. Comecei a confessar de verdade. Não aquelas confissões genéricas. As paradas feias mesmo. E cara, a vida não melhorou da noite pro dia não. Mas EU mudei. Porque a fé não é sobre Deus te dar o que você quer. É sobre você confiar mesmo quando não entende. Hoje eu tenho menos do que tinha antes. Mas tenho paz. Tenho propósito. Tenho certeza de que não tô sozinho. E se você tá passando por isso agora, se você perdeu tudo e tá se perguntando cadê Deus, eu te digo: Ele tá aí. Esperando você parar de fingir que tá bem e se ajoelhar de verdade.\n\n---\n\n## CTA (60-65s)\n\nSe isso fez sentido, me segue. Tem mais história pra contar.\n\n---\n\n# 📊 CHECKLIST DE QUALIDADE\n\n✅ **Hook para o scroll?** SIM - Contraste imediato (perdi tudo vs. fé sobrou)  \n✅ **Risco claro e crível?** SIM - Perda financeira, emocional e espiritual  \n✅ **Tensão real?** SIM - Escolha entre desistir ou se ajoelhar  \n✅ **Propósito conecta emocionalmente?** SIM - Fala com quem está no fundo do poço  \n✅ **CTA soa como convite?** SIM - \"Se isso fez sentido\" = identificação, não súplica\n\n---\n\n**Formato:** Direto pra câmera (testemunho cru estilo iPhone)  \n**Tom:** Vulnerável, real, sem filtro  \n**Duração:** 45-50 segundos  \n**Objetivo:** Conexão emocional profunda + autoridade espiritual autêntica"
+          }
+        ]
+      }
+    },
+    {
+      "method": "GET",
+      "url": "/api/my-business",
+      "status": 200,
+      "post_data": null,
+      "body": {
+        "business": null
+      }
+    },
+    {
+      "method": "GET",
+      "url": "/api/my-business",
+      "status": 200,
+      "post_data": null,
+      "body": {
+        "business": null
+      }
+    },
+    {
+      "method": "GET",
+      "url": "/api/chat/history/conteudo/storytelling",
+      "status": 200,
+      "post_data": null,
+      "body": {
+        "messages": [
+          {
+            "role": "user",
+            "content": "Crie uma legenda curta sobre fe catolica."
+          },
+          {
+            "role": "assistant",
+            "content": "# 🎯 ANÁLISE DO TEMA\n\n**Tema identificado:** Fé católica  \n**Tipo de conteúdo:** Espiritual/Religioso  \n**Objetivo:** Criar conexão emocional através da vulnerabilidade e propósito\n\n---\n\n# 📋 40 GANCHOS CRIADOS\n\n### OPINIÃO CONTROVERSA (10)\n1. A maioria das pessoas vai à missa, mas não vive a fé.\n2. Você reza quando precisa, mas esquece quando está bem.\n3. Ser católico não é ir à igreja. É carregar a cruz todo dia.\n4. Ninguém fala, mas a fé dói antes de libertar.\n5. Você pede milagre, mas não aceita o tempo de Deus.\n6. A verdade que ninguém conta: fé sem ação é ilusão.\n7. Católico de domingo não sobrevive segunda-feira.\n8. Você quer paz, mas não quer perdoar.\n9. Rezar o terço é fácil. Difícil é viver o que ele ensina.\n10. A fé que você mostra nas redes não é a que você vive em casa.\n\n### EDUCACIONAL (10)\n11. 3 sinais de que sua fé está morrendo (e você nem percebeu)\n12. O que ninguém te ensinou sobre oração\n13. Por que você desiste da fé quando as coisas apertam\n14. A diferença entre religião e relacionamento com Deus\n15. Como a confissão mudou minha vida em 30 dias\n16. O erro que todo católico comete na oração\n17. Por que você não sente Deus (e como mudar isso)\n18. 5 mentiras que te afastam da fé\n19. O que Jesus faria no seu lugar agora\n20. Como transformar dor em propósito através da fé\n\n### LISTA (10)\n21. 3 coisas que aprendi perdendo tudo e encontrando Deus\n22. 5 verdades sobre fé que ninguém te conta\n23. 7 sinais de que você está vivendo no piloto automático espiritual\n24. 4 motivos para você não desistir da sua fé hoje\n25. 3 orações que mudaram minha vida completamente\n26. 5 erros que cometi como católico (e como corrigi)\n27. 3 passos para voltar à fé depois de se afastar\n28. 4 verdades duras sobre conversão que ninguém fala\n29. 5 coisas que a igreja não te prepara para enfrentar\n30. 3 razões para você acreditar mesmo quando dói\n\n### ESTILO DE VIDA (10)\n31. Perdi tudo. A fé foi o que sobrou.\n32. O dia que parei de fingir que estava bem\n33. Quando Deus te quebra para te reconstruir\n34. A oração que mudou minha vida em 48 horas\n35. Por que voltei para a igreja depois de 10 anos\n36. O momento em que entendi o que é graça\n37. A verdade sobre minha conversão que ninguém vê\n38. Como a fé me salvou do meu pior inimigo: eu mesmo\n39. O que aconteceu quando parei de negociar com Deus\n40. Por que escolhi a cruz quando podia escolher o mundo\n\n---\n\n# 🎬 ROTEIRO COMPLETO RECOMENDADO\n\n**Framework escolhido:** RAISE (Risco + Autenticidade + Identificação + Stakes + Emoção)  \n**Gancho selecionado:** #31 - \"Perdi tudo. A fé foi o que sobrou.\"  \n**Duração estimada:** 45-50 segundos\n\n---\n\n## HOOK (0-5s)\nPerdi tudo. A fé foi o que sobrou.\n\nE não foi aquela fé bonita de Instagram não.\n\n---\n\n## STAKES (5-35s) [MÍNIMO 600 CARACTERES]\n\nFoi a fé de quem acorda às 3 da manhã sem saber como vai pagar a conta. A fé de quem olha no espelho e não reconhece mais quem tá ali. Eu tinha tudo planejado, mano. Carreira, grana, relacionamento. Tudo desmoronou em 6 meses. E sabe o pior? Eu achava que era católico. Ia na missa, rezava quando lembrava, postava versículo quando tava inspirado. Mas quando a vida virou, quando eu realmente precisei, cadê a fé? Não tinha. Porque eu nunca tinha construído ela de verdade. Eu só decorava as orações. Nunca vivi elas. E aí você tá no fundo do poço, sem ninguém, sem nada, e tem duas escolhas: desistir ou se ajoelhar de verdade. Eu me ajoelhei. Mas não foi bonito. Foi desesperado. Foi real.\n\n---\n\n## PURPOSE (35-60s) [MÍNIMO 600 CARACTERES]\n\nE foi ali, no desespero, que eu entendi o que é graça. Não é você merecer. É Deus te segurar quando você não aguenta mais. Comecei a rezar o terço todo dia. Não porque eu queria. Porque eu precisava. Comecei a confessar de verdade. Não aquelas confissões genéricas. As paradas feias mesmo. E cara, a vida não melhorou da noite pro dia não. Mas EU mudei. Porque a fé não é sobre Deus te dar o que você quer. É sobre você confiar mesmo quando não entende. Hoje eu tenho menos do que tinha antes. Mas tenho paz. Tenho propósito. Tenho certeza de que não tô sozinho. E se você tá passando por isso agora, se você perdeu tudo e tá se perguntando cadê Deus, eu te digo: Ele tá aí. Esperando você parar de fingir que tá bem e se ajoelhar de verdade.\n\n---\n\n## CTA (60-65s)\n\nSe isso fez sentido, me segue. Tem mais história pra contar.\n\n---\n\n# 📊 CHECKLIST DE QUALIDADE\n\n✅ **Hook para o scroll?** SIM - Contraste imediato (perdi tudo vs. fé sobrou)  \n✅ **Risco claro e crível?** SIM - Perda financeira, emocional e espiritual  \n✅ **Tensão real?** SIM - Escolha entre desistir ou se ajoelhar  \n✅ **Propósito conecta emocionalmente?** SIM - Fala com quem está no fundo do poço  \n✅ **CTA soa como convite?** SIM - \"Se isso fez sentido\" = identificação, não súplica\n\n---\n\n**Formato:** Direto pra câmera (testemunho cru estilo iPhone)  \n**Tom:** Vulnerável, real, sem filtro  \n**Duração:** 45-50 segundos  \n**Objetivo:** Conexão emocional profunda + autoridade espiritual autêntica"
+          }
+        ]
+      }
+    },
+    {
+      "method": "GET",
+      "url": "/api/my-business",
+      "status": 200,
+      "post_data": null,
+      "body": {
+        "business": null
+      }
+    },
+    {
+      "method": "GET",
+      "url": "/api/chat/history/conteudo/storytelling",
+      "status": 200,
+      "post_data": null,
+      "body": {
+        "messages": [
+          {
+            "role": "user",
+            "content": "Crie uma legenda curta sobre fe catolica."
+          },
+          {
+            "role": "assistant",
+            "content": "# 🎯 ANÁLISE DO TEMA\n\n**Tema identificado:** Fé católica  \n**Tipo de conteúdo:** Espiritual/Religioso  \n**Objetivo:** Criar conexão emocional através da vulnerabilidade e propósito\n\n---\n\n# 📋 40 GANCHOS CRIADOS\n\n### OPINIÃO CONTROVERSA (10)\n1. A maioria das pessoas vai à missa, mas não vive a fé.\n2. Você reza quando precisa, mas esquece quando está bem.\n3. Ser católico não é ir à igreja. É carregar a cruz todo dia.\n4. Ninguém fala, mas a fé dói antes de libertar.\n5. Você pede milagre, mas não aceita o tempo de Deus.\n6. A verdade que ninguém conta: fé sem ação é ilusão.\n7. Católico de domingo não sobrevive segunda-feira.\n8. Você quer paz, mas não quer perdoar.\n9. Rezar o terço é fácil. Difícil é viver o que ele ensina.\n10. A fé que você mostra nas redes não é a que você vive em casa.\n\n### EDUCACIONAL (10)\n11. 3 sinais de que sua fé está morrendo (e você nem percebeu)\n12. O que ninguém te ensinou sobre oração\n13. Por que você desiste da fé quando as coisas apertam\n14. A diferença entre religião e relacionamento com Deus\n15. Como a confissão mudou minha vida em 30 dias\n16. O erro que todo católico comete na oração\n17. Por que você não sente Deus (e como mudar isso)\n18. 5 mentiras que te afastam da fé\n19. O que Jesus faria no seu lugar agora\n20. Como transformar dor em propósito através da fé\n\n### LISTA (10)\n21. 3 coisas que aprendi perdendo tudo e encontrando Deus\n22. 5 verdades sobre fé que ninguém te conta\n23. 7 sinais de que você está vivendo no piloto automático espiritual\n24. 4 motivos para você não desistir da sua fé hoje\n25. 3 orações que mudaram minha vida completamente\n26. 5 erros que cometi como católico (e como corrigi)\n27. 3 passos para voltar à fé depois de se afastar\n28. 4 verdades duras sobre conversão que ninguém fala\n29. 5 coisas que a igreja não te prepara para enfrentar\n30. 3 razões para você acreditar mesmo quando dói\n\n### ESTILO DE VIDA (10)\n31. Perdi tudo. A fé foi o que sobrou.\n32. O dia que parei de fingir que estava bem\n33. Quando Deus te quebra para te reconstruir\n34. A oração que mudou minha vida em 48 horas\n35. Por que voltei para a igreja depois de 10 anos\n36. O momento em que entendi o que é graça\n37. A verdade sobre minha conversão que ninguém vê\n38. Como a fé me salvou do meu pior inimigo: eu mesmo\n39. O que aconteceu quando parei de negociar com Deus\n40. Por que escolhi a cruz quando podia escolher o mundo\n\n---\n\n# 🎬 ROTEIRO COMPLETO RECOMENDADO\n\n**Framework escolhido:** RAISE (Risco + Autenticidade + Identificação + Stakes + Emoção)  \n**Gancho selecionado:** #31 - \"Perdi tudo. A fé foi o que sobrou.\"  \n**Duração estimada:** 45-50 segundos\n\n---\n\n## HOOK (0-5s)\nPerdi tudo. A fé foi o que sobrou.\n\nE não foi aquela fé bonita de Instagram não.\n\n---\n\n## STAKES (5-35s) [MÍNIMO 600 CARACTERES]\n\nFoi a fé de quem acorda às 3 da manhã sem saber como vai pagar a conta. A fé de quem olha no espelho e não reconhece mais quem tá ali. Eu tinha tudo planejado, mano. Carreira, grana, relacionamento. Tudo desmoronou em 6 meses. E sabe o pior? Eu achava que era católico. Ia na missa, rezava quando lembrava, postava versículo quando tava inspirado. Mas quando a vida virou, quando eu realmente precisei, cadê a fé? Não tinha. Porque eu nunca tinha construído ela de verdade. Eu só decorava as orações. Nunca vivi elas. E aí você tá no fundo do poço, sem ninguém, sem nada, e tem duas escolhas: desistir ou se ajoelhar de verdade. Eu me ajoelhei. Mas não foi bonito. Foi desesperado. Foi real.\n\n---\n\n## PURPOSE (35-60s) [MÍNIMO 600 CARACTERES]\n\nE foi ali, no desespero, que eu entendi o que é graça. Não é você merecer. É Deus te segurar quando você não aguenta mais. Comecei a rezar o terço todo dia. Não porque eu queria. Porque eu precisava. Comecei a confessar de verdade. Não aquelas confissões genéricas. As paradas feias mesmo. E cara, a vida não melhorou da noite pro dia não. Mas EU mudei. Porque a fé não é sobre Deus te dar o que você quer. É sobre você confiar mesmo quando não entende. Hoje eu tenho menos do que tinha antes. Mas tenho paz. Tenho propósito. Tenho certeza de que não tô sozinho. E se você tá passando por isso agora, se você perdeu tudo e tá se perguntando cadê Deus, eu te digo: Ele tá aí. Esperando você parar de fingir que tá bem e se ajoelhar de verdade.\n\n---\n\n## CTA (60-65s)\n\nSe isso fez sentido, me segue. Tem mais história pra contar.\n\n---\n\n# 📊 CHECKLIST DE QUALIDADE\n\n✅ **Hook para o scroll?** SIM - Contraste imediato (perdi tudo vs. fé sobrou)  \n✅ **Risco claro e crível?** SIM - Perda financeira, emocional e espiritual  \n✅ **Tensão real?** SIM - Escolha entre desistir ou se ajoelhar  \n✅ **Propósito conecta emocionalmente?** SIM - Fala com quem está no fundo do poço  \n✅ **CTA soa como convite?** SIM - \"Se isso fez sentido\" = identificação, não súplica\n\n---\n\n**Formato:** Direto pra câmera (testemunho cru estilo iPhone)  \n**Tom:** Vulnerável, real, sem filtro  \n**Duração:** 45-50 segundos  \n**Objetivo:** Conexão emocional profunda + autoridade espiritual autêntica"
+          }
+        ]
+      }
+    },
+    {
+      "method": "GET",
+      "url": "/api/notes",
+      "status": 200,
+      "post_data": null,
+      "body": {
+        "notes": []
+      }
+    },
+    {
+      "method": "GET",
+      "url": "/api/chat/history/criativo",
+      "status": 200,
+      "post_data": null,
+      "body": {
+        "messages": [
+          {
+            "role": "user",
+            "content": "Melhore essa copy: Você que é padre, seminarista, canonista, a gente precisa conversar sobre uma coisa. Com certeza os senhores sabem que as leis da Igreja nem sempre estiveram codificadas num código de direito canônico. As leis da Igreja estavam contidas em vários documentos, como os Decretais de Gregório IX, os Decretos de Graciano, Clementinas, e por aí vai, formando o grande corpus iuris canonici. Só que eram documentos, né, bem complexos de se entender. Tanto é que Papa São Pio X e Bento XV viram a necessidade de codificar tudo em um único código, o famoso Código de Direito Canônico Pio-Benedictino de 1917. E cá entre nós, de Direito Canônico todo mundo sabe que existe, mas é todo mundo que sabe aplicar? Olha, já escutei muita reclamação dentre os próprios clérigos de que o Direito Canônico tem sido muito relativizado e que não existe quase um norte para se interpretar essas leis. Mas olha, eu tô aqui para ajudar. A Custódia Fidei, junto com a Editora Cardeal, está lançando os comentários ao Código de Direito Canônico de 1917, do Dom Charles Augustine, com todas as fontes históricas e comentários bem robustos, fontes filosóficas também, para melhor entendimento do Direito Canônico de 1917. E sim, eu sei, o que é utilizado atualmente é o de 83, porém muitos cânones do de 83 São repetições do dia 17. E entender, estudar os comentários do Dom Charles Augustine ao Código do Dia 17 pode sim ser um luzeiro para interpretação de muitos cânones atuais. Mas a melhor notícia é que os comentários estão com desconto maravilhoso e frete grátis para os 100 primeiros que comprarem. Agora, notícia ruim é que o frete grátis já tá acabando e logo logo o desconto também já vai acabar. Assim como a campanha. E para que eu possa te ajudar mais ainda, basta que você clique aqui embaixo em saiba mais para que você possa logo garantir o seu. Os envios serão feitos em junho ainda deste ano."
+          },
+          {
+            "role": "assistant",
+            "content": "# COPY OTIMIZADA - VERSÃO PROFISSIONAL DE ALTA CONVERSÃO\n\n---\n\n**[HOOK - Padrão de Interrupção + Autoridade]**\n\nPadre. Seminarista. Canonista.  \nSe você já sentiu que o Direito Canônico virou terra de ninguém...  \n...onde cada um interpreta como quer, sem norte, sem rigor, sem fundamento histórico...  \nEntão essa mensagem é para você.\n\n---\n\n**[CONEXÃO - Validação da Dor + Contexto Histórico]**\n\nPorque todos sabem que o Direito Canônico *existe*.  \nMas quantos realmente sabem *aplicá-lo* com segurança?\n\nQuantas vezes você já viu decisões pastorais sendo tomadas...  \n...sem critério jurídico sólido?  \n...sem respeito às fontes?  \n...sem compreensão da tradição canônica que sustenta a Igreja há séculos?\n\nE olha: não é culpa sua.\n\nPorque o Direito Canônico sempre foi *complexo*.  \nAntes de 1917, as leis da Igreja estavam espalhadas em dezenas de documentos:  \nDecretais de Gregório IX, Decretos de Graciano, Clementinas...  \nUm verdadeiro labirinto jurídico que formava o *Corpus Iuris Canonici*.\n\nFoi por isso que **São Pio X e Bento XV** viram a urgência de codificar tudo num único código:  \nO **Código Pio-Beneditino de 1917**.\n\n---\n\n**[PROBLEMA - Agitação da Dor Atual]**\n\nMas mesmo com o Código de 1983 em vigor...  \n...a verdade é brutal:\n\n**O Direito Canônico tem sido relativizado.**\n\nCânones são ignorados.  \nInterpretações são feitas sem critério.  \nE o que deveria ser **fundamento sólido** da vida eclesial...  \n...virou terreno pantanoso de subjetivismo.\n\nVocê já ouviu isso entre os próprios clérigos, não é?  \nEssa sensação de que falta **norte interpretativo**.  \nFalta **rigor**.  \nFalta **fundamento histórico e filosófico** para entender o que a Igreja *realmente* quis dizer em cada cânon.\n\nE sabe qual é o pior?  \nMuitos cânones do Código de 1983 são **repetições literais** do Código de 1917.\n\nEntão se você não entende o de 1917...  \n...como vai aplicar o de 1983 com segurança?\n\n---\n\n**[SOLUÇÃO - Apresentação da Oferta com Autoridade]**\n\nÉ exatamente por isso que a **Custódia Fidei**, em parceria com a **Editora Cardeal**...  \n...está lançando algo que pode mudar completamente a forma como você estuda e aplica o Direito Canônico:\n\n**Os Comentários ao Código de Direito Canônico de 1917**  \n**de Dom Charles Augustine.**\n\nE não é \"mais um livro de Direito Canônico\".\n\nEstamos falando de:\n\n✅ **Comentários cânon por cânon** do Código de 1917  \n✅ **Todas as fontes históricas** que fundamentam cada lei  \n✅ **Análise filosófica e teológica** para interpretação precisa  \n✅ **Rigor acadêmico** que serve de base para entender o Código de 1983\n\nPorque aqui está a verdade que ninguém te contou:\n\n**Entender o Código de 1917 é ter a chave de interpretação do Código de 1983.**\n\nMuitos cânones atuais são repetições.  \nE quando você estuda os comentários de Dom Charles Augustine...  \n...você não está apenas \"lendo sobre o passado\".\n\nVocê está ganhando **clareza interpretativa** para o presente.\n\n---\n\n**[PROVA SOCIAL + URGÊNCIA]**\n\nE olha: já tem gente garantindo.\n\nPorque além de ser uma obra **inédita no Brasil**...  \n...estamos oferecendo algo que não vai durar:\n\n🔥 **Desconto exclusivo** para os primeiros compradores  \n🔥 **Frete grátis** para os 100 primeiros pedidos  \n\nMas aqui está o problema:\n\n**O frete grátis já está acabando.**  \n**O desconto também.**  \n**E a campanha tem prazo.**\n\nIsso significa que se você não agir agora...  \n...vai pagar mais caro.  \nOu pior: vai ficar sem.\n\n---\n\n**[OFERTA + CTA - Chamada Para Ação Direta]**\n\nEntão se você quer ter em mãos...  \n...a obra de referência que vai te dar **segurança jurídica canônica**...  \n...com fontes históricas, filosóficas e teológicas que nenhum outro comentário oferece no Brasil...\n\n**Clique agora no botão \"Saiba Mais\" abaixo.**\n\nGaranta seu exemplar.  \nGaranta o desconto.  \nGaranta o frete grátis enquanto ainda dá tempo.\n\nOs envios começam ainda em **junho deste ano**.\n\nE lembre-se:\n\n**Quem domina as fontes, domina a interpretação.**  \n**Quem domina a interpretação, domina a aplicação.**\n\nNão deixe o Direito Canônico ser relativizado.  \nNão deixe suas decisões pastorais ficarem sem fundamento.\n\n**Clique agora e garanta o seu.**\n\n---\n\n## 🧠 RACIONAL ESTRATÉGICO DA COPY\n\n### **1. Gatilhos Emocionais Utilizados:**\n- **Autoridade** (São Pio X, Bento XV, Dom Charles Augustine)\n- **Escassez** (100 primeiros, frete grátis acabando)\n- **Urgência** (campanha com prazo, desconto temporário)\n- **Dor/Frustração** (relativização do Direito Canônico, falta de norte)\n- **Solução Exclusiva** (obra inédita no Brasil, rigor acadêmico)\n\n### **2. Emoção Dominante Ativada:**\n**Frustração transformada em Esperança.**  \nO público sente a dor da falta de rigor canônico → e vê a solução como \"a chave\" para resolver isso.\n\n### **3. Nível de Consciência do Público:**\n**Nível 3-4 (Consciente do Problema + Consciente da Solução).**  \nEles sabem que o Direito Canônico é relativizado, mas não sabem que os Comentários de 1917 são a chave interpretativa.\n\n### **4. Estrutura Aplicada:**\n**HOOK → CONEXÃO → PROBLEMA → AGITAÇÃO → SOLUÇÃO → PROVA → OFERTA → CTA**\n\n### **5. Referências Teóricas Usadas:**\n- **Alex Hormozi (Price Raise):** \"A forma mais fácil de fazer mais dinheiro é cobrar mais pelas mesmas coisas\" → aqui, aplicado como \"a forma mais eficaz de dominar o Direito Canônico é ir à fonte histórica\".\n- **121 Hooks (Hormozi):** Uso de padrões de interrupção + validação de dor.\n- **Fast Cash (Hormozi):** Oferta ultra-premium com justificativa de valor alto (rigor acadêmico, fontes históricas).\n- **Lead Nurture (Hormozi):** Remoção de fricção (\"Clique agora\") + aumento de disponibilidade emocional (\"não deixe o Direito Canônico ser relativizado\").\n\n---\n\n## 🎯 VARIAÇÕES TESTÁVEIS\n\n### **Hook Alternativo 1:**\n\"Você já viu um padre tomar uma decisão canônica... sem saber se estava certo ou errado? Pois é. E não é culpa dele.\"\n\n### **Hook Alternativo 2:**\n\"Se o Direito Canônico fosse levado a sério... metade das decisões pastorais seriam diferentes. E você sabe disso.\"\n\n### **CTA Alternativo:**\n\"Clique agora e seja um dos 100 primeiros a garantir frete grátis + desconto exclusivo. Depois disso, você vai pagar mais caro. Literalmente.\"\n\n---\n\n**Tempo estimado de leitura/fala:** 1min45s  \n**Foco:** Conversão direta com autoridade histórica e urgência controlada."
+          },
+          {
+            "role": "user",
+            "content": "Crie uma legenda curta sobre fe catolica."
+          },
+          {
+            "role": "assistant",
+            "content": "# LEGENDA CURTA - FÉ CATÓLICA\n\n---\n\n**VERSÃO 1 (Reflexiva - 25 palavras)**\n\nA fé católica não é sentimento.  \nÉ certeza.  \nCerteza de que Cristo venceu a morte.  \nE que você, batizado Nele, também vencerá.  \nEssa é a nossa fé.\n\n---\n\n**VERSÃO 2 (Combativa - 22 palavras)**\n\nFé católica não é religião de conveniência.  \nÉ cruz.  \nÉ renúncia.  \nÉ morrer para si mesmo.  \nE ressuscitar em Cristo.  \nTodos os dias.\n\n---\n\n**VERSÃO 3 (Esperançosa - 20 palavras)**\n\nA fé católica te dá uma certeza:  \nVocê não está sozinho.  \nCristo está presente.  \nNa Eucaristia.  \nNo Sacrário.  \nSempre.\n\n---\n\n**VERSÃO 4 (Direta - 18 palavras)**\n\nFé católica é isso:  \nCrer no que não se vê.  \nEsperar no que não se tem.  \nAmar até o fim.\n\n---\n\n**VERSÃO 5 (Mística - 24 palavras)**\n\nA fé católica te ensina:  \nO mundo passa.  \nA carne perece.  \nMas a alma que crê em Cristo...  \nEssa vive para sempre.\n\n---\n\n## 🧠 RACIONAL ESTRATÉGICO\n\n**Gatilhos usados:**  \n- **Identidade** (pertencimento à fé católica)  \n- **Contraste** (fé verdadeira vs. religião de conveniência)  \n- **Certeza/Segurança** (Cristo presente, vitória garantida)  \n- **Sacrifício/Nobreza** (cruz, renúncia, morrer para si)  \n\n**Emoção dominante:**  \n**Convicção + Pertencimento.**  \n\n**Público-alvo:**  \nCatólicos praticantes de nível 4-5 de consciência (já sabem o que é fé, buscam aprofundamento/reafirmação).\n\n**Formato:**  \nCurto, direto, sem floreios.  \nLinguagem de quem fala para quem já entende — não é \"marketeira\", é confessional.\n\n---\n\nEscolha a versão que mais combina com o tom do seu conteúdo. Ou me diga o contexto específico (post, story, reel) que ajusto ainda mais."
+          }
+        ]
+      }
+    },
+    {
+      "method": "GET",
+      "url": "/api/my-business",
+      "status": 200,
+      "post_data": null,
+      "body": {
+        "business": null
+      }
+    },
+    {
+      "method": "GET",
+      "url": "/api/my-business",
+      "status": 200,
+      "post_data": null,
+      "body": {
+        "business": null
+      }
+    },
+    {
+      "method": "GET",
+      "url": "/api/chat/history/conteudo/storytelling",
+      "status": 200,
+      "post_data": null,
+      "body": {
+        "messages": [
+          {
+            "role": "user",
+            "content": "Crie uma legenda curta sobre fe catolica."
+          },
+          {
+            "role": "assistant",
+            "content": "# 🎯 ANÁLISE DO TEMA\n\n**Tema identificado:** Fé católica  \n**Tipo de conteúdo:** Espiritual/Religioso  \n**Objetivo:** Criar conexão emocional através da vulnerabilidade e propósito\n\n---\n\n# 📋 40 GANCHOS CRIADOS\n\n### OPINIÃO CONTROVERSA (10)\n1. A maioria das pessoas vai à missa, mas não vive a fé.\n2. Você reza quando precisa, mas esquece quando está bem.\n3. Ser católico não é ir à igreja. É carregar a cruz todo dia.\n4. Ninguém fala, mas a fé dói antes de libertar.\n5. Você pede milagre, mas não aceita o tempo de Deus.\n6. A verdade que ninguém conta: fé sem ação é ilusão.\n7. Católico de domingo não sobrevive segunda-feira.\n8. Você quer paz, mas não quer perdoar.\n9. Rezar o terço é fácil. Difícil é viver o que ele ensina.\n10. A fé que você mostra nas redes não é a que você vive em casa.\n\n### EDUCACIONAL (10)\n11. 3 sinais de que sua fé está morrendo (e você nem percebeu)\n12. O que ninguém te ensinou sobre oração\n13. Por que você desiste da fé quando as coisas apertam\n14. A diferença entre religião e relacionamento com Deus\n15. Como a confissão mudou minha vida em 30 dias\n16. O erro que todo católico comete na oração\n17. Por que você não sente Deus (e como mudar isso)\n18. 5 mentiras que te afastam da fé\n19. O que Jesus faria no seu lugar agora\n20. Como transformar dor em propósito através da fé\n\n### LISTA (10)\n21. 3 coisas que aprendi perdendo tudo e encontrando Deus\n22. 5 verdades sobre fé que ninguém te conta\n23. 7 sinais de que você está vivendo no piloto automático espiritual\n24. 4 motivos para você não desistir da sua fé hoje\n25. 3 orações que mudaram minha vida completamente\n26. 5 erros que cometi como católico (e como corrigi)\n27. 3 passos para voltar à fé depois de se afastar\n28. 4 verdades duras sobre conversão que ninguém fala\n29. 5 coisas que a igreja não te prepara para enfrentar\n30. 3 razões para você acreditar mesmo quando dói\n\n### ESTILO DE VIDA (10)\n31. Perdi tudo. A fé foi o que sobrou.\n32. O dia que parei de fingir que estava bem\n33. Quando Deus te quebra para te reconstruir\n34. A oração que mudou minha vida em 48 horas\n35. Por que voltei para a igreja depois de 10 anos\n36. O momento em que entendi o que é graça\n37. A verdade sobre minha conversão que ninguém vê\n38. Como a fé me salvou do meu pior inimigo: eu mesmo\n39. O que aconteceu quando parei de negociar com Deus\n40. Por que escolhi a cruz quando podia escolher o mundo\n\n---\n\n# 🎬 ROTEIRO COMPLETO RECOMENDADO\n\n**Framework escolhido:** RAISE (Risco + Autenticidade + Identificação + Stakes + Emoção)  \n**Gancho selecionado:** #31 - \"Perdi tudo. A fé foi o que sobrou.\"  \n**Duração estimada:** 45-50 segundos\n\n---\n\n## HOOK (0-5s)\nPerdi tudo. A fé foi o que sobrou.\n\nE não foi aquela fé bonita de Instagram não.\n\n---\n\n## STAKES (5-35s) [MÍNIMO 600 CARACTERES]\n\nFoi a fé de quem acorda às 3 da manhã sem saber como vai pagar a conta. A fé de quem olha no espelho e não reconhece mais quem tá ali. Eu tinha tudo planejado, mano. Carreira, grana, relacionamento. Tudo desmoronou em 6 meses. E sabe o pior? Eu achava que era católico. Ia na missa, rezava quando lembrava, postava versículo quando tava inspirado. Mas quando a vida virou, quando eu realmente precisei, cadê a fé? Não tinha. Porque eu nunca tinha construído ela de verdade. Eu só decorava as orações. Nunca vivi elas. E aí você tá no fundo do poço, sem ninguém, sem nada, e tem duas escolhas: desistir ou se ajoelhar de verdade. Eu me ajoelhei. Mas não foi bonito. Foi desesperado. Foi real.\n\n---\n\n## PURPOSE (35-60s) [MÍNIMO 600 CARACTERES]\n\nE foi ali, no desespero, que eu entendi o que é graça. Não é você merecer. É Deus te segurar quando você não aguenta mais. Comecei a rezar o terço todo dia. Não porque eu queria. Porque eu precisava. Comecei a confessar de verdade. Não aquelas confissões genéricas. As paradas feias mesmo. E cara, a vida não melhorou da noite pro dia não. Mas EU mudei. Porque a fé não é sobre Deus te dar o que você quer. É sobre você confiar mesmo quando não entende. Hoje eu tenho menos do que tinha antes. Mas tenho paz. Tenho propósito. Tenho certeza de que não tô sozinho. E se você tá passando por isso agora, se você perdeu tudo e tá se perguntando cadê Deus, eu te digo: Ele tá aí. Esperando você parar de fingir que tá bem e se ajoelhar de verdade.\n\n---\n\n## CTA (60-65s)\n\nSe isso fez sentido, me segue. Tem mais história pra contar.\n\n---\n\n# 📊 CHECKLIST DE QUALIDADE\n\n✅ **Hook para o scroll?** SIM - Contraste imediato (perdi tudo vs. fé sobrou)  \n✅ **Risco claro e crível?** SIM - Perda financeira, emocional e espiritual  \n✅ **Tensão real?** SIM - Escolha entre desistir ou se ajoelhar  \n✅ **Propósito conecta emocionalmente?** SIM - Fala com quem está no fundo do poço  \n✅ **CTA soa como convite?** SIM - \"Se isso fez sentido\" = identificação, não súplica\n\n---\n\n**Formato:** Direto pra câmera (testemunho cru estilo iPhone)  \n**Tom:** Vulnerável, real, sem filtro  \n**Duração:** 45-50 segundos  \n**Objetivo:** Conexão emocional profunda + autoridade espiritual autêntica"
+          }
+        ]
+      }
+    }
+  ],
+  "unique_endpoints": [
+    "POST /api/auth/login",
+    "GET /api/chat/history/criativo",
+    "GET /api/notes",
+    "GET /api/my-business",
+    "GET /api/chat/history/conteudo/storytelling"
+  ]
+}
